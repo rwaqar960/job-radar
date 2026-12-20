@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-19T21:05:29+00:00",
+    "generatedAt": "2026-12-20T04:34:45+00:00",
     "stacks": [
         "flutter",
         "android",
@@ -23,7 +23,973 @@
     },
     "jobs": [
         {
+            "id": 463,
+            "source": "himalayas",
+            "title": "PESSOA ANALISTA DE REQUISITOS S\u00caNIOR (REMOTO)",
+            "company": "Pitang",
+            "location": "Brazil",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/pitang/jobs/pessoa-analista-de-requisitos-senior-remoto?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T03:17:16+00:00"
+        },
+        {
+            "id": 464,
+            "source": "himalayas",
+            "title": "Consultor(a) IBM Watson Assistant S\u00eanior",
+            "company": "Tec2cloud",
+            "location": "Brazil",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/tec2cloud/jobs/consultor-a-ibm-watson-assistant-senior?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T03:10:43+00:00"
+        },
+        {
+            "id": 465,
+            "source": "himalayas",
+            "title": "Customer Support Agent \u2013 English & Spanish",
+            "company": "KeyNest",
+            "location": "Brazil",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/keynest/jobs/customer-support-agent-english-spanish?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T03:05:58+00:00"
+        },
+        {
+            "id": 466,
+            "source": "himalayas",
+            "title": "Data Ops Engineer",
+            "company": "MKS2 Technologies",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/mks2-technologies/jobs/data-ops-engineer?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T03:03:40+00:00"
+        },
+        {
+            "id": 467,
+            "source": "himalayas",
+            "title": "Consultor SAP SD | Part time",
+            "company": "Essence",
+            "location": "Brazil",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/essence/jobs/consultor-sap-sd-part-time?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T03:02:32+00:00"
+        },
+        {
+            "id": 468,
+            "source": "himalayas",
+            "title": "Keying Systems Specialist (USA Remote, US)",
+            "company": "dormakaba",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/dormakaba/jobs/keying-systems-specialist-usa-remote-us?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:55:41+00:00"
+        },
+        {
+            "id": 469,
+            "source": "himalayas",
+            "title": "System Security Engineer",
+            "company": "Hathiant",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/hathiant/jobs/system-security-engineer?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:55:08+00:00"
+        },
+        {
+            "id": 470,
+            "source": "himalayas",
+            "title": "Performance Strategist (Ad Operations Executive)",
+            "company": "Liftoff LLC",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/liftoff-llc/jobs/performance-strategist-ad-operations-executive?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:54:35+00:00"
+        },
+        {
+            "id": 471,
+            "source": "himalayas",
+            "title": "Licensing Coordinator (Contractor)",
+            "company": "Duolingo",
+            "location": "Worldwide",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/duolingo/jobs/licensing-coordinator-contractor?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:52:31+00:00"
+        },
+        {
+            "id": 472,
+            "source": "himalayas",
+            "title": "Eligibility Specialist, Medicaid",
+            "company": "Accompany Health",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/accompany-health/jobs/eligibility-specialist-medicaid?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:49:16+00:00"
+        },
+        {
+            "id": 473,
+            "source": "himalayas",
+            "title": "Senior Clinical Research Associate - Cardiology - East",
+            "company": "Worldwide Clinical Trials",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-clinical-research-associate-cardiology-east?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:48:33+00:00"
+        },
+        {
+            "id": 474,
+            "source": "himalayas",
+            "title": "Teamlead Sales (w/m/d) \u2013 B2B SaaS | Fokus auf F\u00fchrung & Wachstum",
+            "company": "Peter Park",
+            "location": "Germany",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/peter-park-de/jobs/teamlead-sales-w-m-d-b2b-saas-fokus-auf-fuhrung-wachstum?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:47:06+00:00"
+        },
+        {
+            "id": 475,
+            "source": "himalayas",
+            "title": "Staff Quantitative User Researcher",
+            "company": "Mozilla",
+            "location": "Canada",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/mozilla/jobs/staff-quantitative-user-researcher?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:45:50+00:00"
+        },
+        {
+            "id": 476,
+            "source": "himalayas",
+            "title": "Manager, Provider Directory Growth",
+            "company": "Talkspace",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/talkspace/jobs/manager-provider-directory-growth?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:45:50+00:00"
+        },
+        {
+            "id": 477,
+            "source": "himalayas",
+            "title": "Lead Process Engineer",
+            "company": "Halker Consulting",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/halker-consulting/jobs/lead-process-engineer?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:45:44+00:00"
+        },
+        {
+            "id": 478,
+            "source": "himalayas",
+            "title": "Global Head of Technical Regulatory & Quality (CMC, Quality & MDD)",
+            "company": "ICON",
+            "location": "United Kingdom",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/iconplc/jobs/global-head-of-technical-regulatory-quality-cmc-quality-mdd-3647269371?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:44:58+00:00"
+        },
+        {
+            "id": 479,
+            "source": "himalayas",
+            "title": "Senior Clinical Research Associate - Metabolic / Endocrinology",
+            "company": "Worldwide Clinical Trials",
+            "location": "United States",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-clinical-research-associate-metabolic-endocrinology?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:44:09+00:00"
+        },
+        {
+            "id": 480,
+            "source": "himalayas",
+            "title": "Sales Representative (LATAM)",
+            "company": "5C Company LLC",
+            "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/5c-company-llc/jobs/sales-representative-latam-5402234451?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:41:01+00:00"
+        },
+        {
+            "id": 481,
+            "source": "himalayas",
+            "title": "Junior AI Developer",
+            "company": "Nucleus Financial",
+            "location": "United Kingdom",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/nucleus-financial/jobs/junior-ai-developer?utm_source=api",
+            "tags": [],
+            "posted_at": "2026-12-20T02:40:47+00:00"
+        },
+        {
+            "id": 482,
+            "source": "himalayas",
+            "title": "Senior PHP Symfony Developer",
+            "company": "WIRE IT",
+            "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, \u00c5land Islands",
+            "is_remote": true,
+            "url": "https://himalayas.app/companies/wire-it/jobs/senior-php-symfony-developer?utm_source=api",
+            "tags": [
+                "php"
+            ],
+            "posted_at": "2026-12-20T02:40:04+00:00"
+        },
+        {
+            "id": 350,
+            "source": "arbeitnow",
+            "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+            "company": "Nebius",
+            "location": "Amsterdam",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:25+00:00"
+        },
+        {
+            "id": 351,
+            "source": "arbeitnow",
+            "title": "Senior Systems Software Engineer, GPU Compute",
+            "company": "Nebius",
+            "location": "Amsterdam",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:25+00:00"
+        },
+        {
+            "id": 352,
+            "source": "arbeitnow",
+            "title": "Senior System Engineer (Storage Virtualization Team)",
+            "company": "Nebius",
+            "location": "Amsterdam",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:25+00:00"
+        },
+        {
+            "id": 353,
+            "source": "arbeitnow",
+            "title": "Lead Software Engineer (YDB Team)",
+            "company": "Nebius",
+            "location": "Amsterdam",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/nebius/lead-software-engineer-ydb-team-amsterdam-488826",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:25+00:00"
+        },
+        {
+            "id": 300,
+            "source": "arbeitnow",
+            "title": "Lead Software Engineer (YDB Team)",
+            "company": "Nebius",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.ch/jobs/companies/nebius/lead-software-engineer-ydb-team-419087",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:24+00:00"
+        },
+        {
+            "id": 100,
+            "source": "arbeitnow",
+            "title": "Software Engineer/Architect",
+            "company": "orcristtechnologies",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:23+00:00"
+        },
+        {
+            "id": 101,
+            "source": "arbeitnow",
+            "title": "Data Platform Engineer",
+            "company": "orcristtechnologies",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:23+00:00"
+        },
+        {
+            "id": 102,
+            "source": "arbeitnow",
+            "title": "Senior System Engineer (Storage Virtualization Team)",
+            "company": "Nebius",
+            "location": "Berlin",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-berlin-196630",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:23+00:00"
+        },
+        {
+            "id": 200,
+            "source": "arbeitnow",
+            "title": "Senior System Engineer (Storage Virtualization Team)",
+            "company": "Nebius",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-london-466195",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:23+00:00"
+        },
+        {
+            "id": 201,
+            "source": "arbeitnow",
+            "title": "Lead Software Engineer (YDB Team)",
+            "company": "Nebius",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/lead-software-engineer-ydb-team-london-201673",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:23+00:00"
+        },
+        {
+            "id": 103,
+            "source": "arbeitnow",
+            "title": "Lead Software Engineer (YDB Team)",
+            "company": "Nebius",
+            "location": "Berlin",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/nebius/lead-software-engineer-ydb-team-berlin-455747",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:22+00:00"
+        },
+        {
+            "id": 202,
+            "source": "arbeitnow",
+            "title": "Senior Manager, Product Strategy & Operations, DashOS",
+            "company": "Deliveroo",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-manager-product-strategy-operations-dashos-london-275997",
+            "tags": [],
+            "posted_at": "2026-12-20T00:55:20+00:00"
+        },
+        {
             "id": 250,
+            "source": "arbeitnow",
+            "title": "Group Financial Controller",
+            "company": "Ami",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/ami/group-financial-controller-paris-66926",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:21+00:00"
+        },
+        {
+            "id": 251,
+            "source": "arbeitnow",
+            "title": "Machine Learning Engineer Intern",
+            "company": "Noialabs",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/noialabs/machine-learning-engineer-intern-paris-417923",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:21+00:00"
+        },
+        {
+            "id": 203,
+            "source": "arbeitnow",
+            "title": "Enterprise Account Executive",
+            "company": "Kernel",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/kernel/enterprise-account-executive-london-389687",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:20+00:00"
+        },
+        {
+            "id": 204,
+            "source": "arbeitnow",
+            "title": "Mid-Market Account Executive",
+            "company": "Kernel",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/kernel/mid-market-account-executive-london-186072",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:20+00:00"
+        },
+        {
+            "id": 104,
+            "source": "arbeitnow",
+            "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+            "company": "ElevenLabs",
+            "location": "Remote",
+            "is_remote": true,
+            "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:18+00:00"
+        },
+        {
+            "id": 105,
+            "source": "arbeitnow",
+            "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+            "company": "ElevenLabs",
+            "location": "Remote",
+            "is_remote": true,
+            "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:18+00:00"
+        },
+        {
+            "id": 106,
+            "source": "arbeitnow",
+            "title": "Customer Success Partnerships Manager",
+            "company": "Pencil",
+            "location": "Germany",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:18+00:00"
+        },
+        {
+            "id": 205,
+            "source": "arbeitnow",
+            "title": "Senior People Partner \u2013 Product & Functions",
+            "company": "M Kopa",
+            "location": "UK",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/m-kopa/senior-people-partner-product-functions-london-238793",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:18+00:00"
+        },
+        {
+            "id": 206,
+            "source": "arbeitnow",
+            "title": "Head of Engineering - Optimisation & Control",
+            "company": "Kraken",
+            "location": "London, UK",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/head-of-engineering-optimisation-control-london-173356",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:18+00:00"
+        },
+        {
+            "id": 107,
+            "source": "arbeitnow",
+            "title": "Client Delivery Lead - German Speaking (m/w/d)",
+            "company": "Kraken",
+            "location": "Berlin, Germany",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-german-speaking-berlin-88676",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 108,
+            "source": "arbeitnow",
+            "title": "PR & Communications Manager - Germany",
+            "company": "Cohere",
+            "location": "Berlin",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/cohere/pr-communications-manager-germany-berlin-265492",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 109,
+            "source": "arbeitnow",
+            "title": "PR and Brand Manager",
+            "company": "Almedia",
+            "location": "Berlin",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 207,
+            "source": "arbeitnow",
+            "title": "Director of Operations",
+            "company": "Freetrade",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/freetrade/director-of-operations-london-408450",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 208,
+            "source": "arbeitnow",
+            "title": "Account Executive (Inbound)",
+            "company": "Fundingcircle",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/account-executive-inbound-london-14735",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 209,
+            "source": "arbeitnow",
+            "title": "Account Executive",
+            "company": "9Fin",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/account-executive-london-369346",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:17+00:00"
+        },
+        {
+            "id": 110,
+            "source": "arbeitnow",
+            "title": "GTM Lead Germany",
+            "company": "Parallel",
+            "location": "Munich",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/parallel/gtm-lead-germany-munich-378172",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:16+00:00"
+        },
+        {
+            "id": 111,
+            "source": "arbeitnow",
+            "title": "Product Designer",
+            "company": "Knowunity GmbH",
+            "location": "Berlin",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:16+00:00"
+        },
+        {
+            "id": 252,
+            "source": "arbeitnow",
+            "title": "Product Designer",
+            "company": "Parallel",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:16+00:00"
+        },
+        {
+            "id": 253,
+            "source": "arbeitnow",
+            "title": "Engineering Manager",
+            "company": "Parallel",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/parallel/engineering-manager-paris-461741",
+            "tags": [],
+            "posted_at": "2026-12-20T00:40:16+00:00"
+        },
+        {
+            "id": 354,
+            "source": "arbeitnow",
+            "title": "Afstudeerstage Systems & Control - Slimme wisselverwarming",
+            "company": "Movares",
+            "location": "Utrecht, Utrecht, Nederland",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/movares/afstudeerstage-systems-control-slimme-wisselverwarming-utrecht-407694",
+            "tags": [],
+            "posted_at": "2026-12-20T00:32:01+00:00"
+        },
+        {
+            "id": 254,
+            "source": "arbeitnow",
+            "title": "Ing\u00e9nieur Fabrication / Adjoint Responsable Fabrication \u2013 Chaudronnerie Nucl\u00e9aire (H/F)",
+            "company": "EXOCETH CONSULTING",
+            "location": "V\u00e9lizy, \u00cele-de-France, France",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/exoceth-consulting/ingenieur-fabrication-adjoint-responsable-fabrication-chaudronnerie-nucleaire-h-f-velizy-238074",
+            "tags": [],
+            "posted_at": "2026-12-20T00:31:58+00:00"
+        },
+        {
+            "id": 342,
+            "source": "arbeitnow",
+            "title": "Head of Industrial Product Security (a)",
+            "company": "cyberunity AG",
+            "location": "Z\u00fcrich",
+            "is_remote": true,
+            "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+            "tags": [],
+            "posted_at": "2026-12-20T00:17:20+00:00"
+        },
+        {
+            "id": 355,
+            "source": "arbeitnow",
+            "title": "Senior Regulatory Affairs Engineer",
+            "company": "Luke Recruitment",
+            "location": "Veenendaal, Netherlands",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/luke-recruitment/senior-regulatory-affairs-engineer-veenendaal-194956",
+            "tags": [],
+            "posted_at": "2026-12-19T22:20:05+00:00"
+        },
+        {
+            "id": 210,
+            "source": "arbeitnow",
+            "title": "Expression of Interest \u2013 Contractor Engagement \u2013 BIM Information Managers",
+            "company": "Bakerhicks",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/bakerhicks/expression-of-interest-contractor-engagement-bim-information-managers-203934",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:32+00:00"
+        },
+        {
+            "id": 112,
+            "source": "arbeitnow",
+            "title": "Principal Engineer (m/f/d)",
+            "company": "autoscout24",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
+            "tags": [
+                "java"
+            ],
+            "posted_at": "2026-12-19T21:55:31+00:00"
+        },
+        {
+            "id": 113,
+            "source": "arbeitnow",
+            "title": "Principal Engineer (m/f/d)",
+            "company": "autoscout24",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
+            "tags": [
+                "java"
+            ],
+            "posted_at": "2026-12-19T21:55:31+00:00"
+        },
+        {
+            "id": 114,
+            "source": "arbeitnow",
+            "title": "Engineering Manager, Business Technology  (m/f/d)",
+            "company": "autoscout24",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-76136",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:31+00:00"
+        },
+        {
+            "id": 115,
+            "source": "arbeitnow",
+            "title": "Product Manager* \u2013 Artificial Intelligence",
+            "company": "capco",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-329758",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:30+00:00"
+        },
+        {
+            "id": 116,
+            "source": "arbeitnow",
+            "title": "Product Manager* \u2013 Artificial Intelligence",
+            "company": "capco",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-172304",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:30+00:00"
+        },
+        {
+            "id": 117,
+            "source": "arbeitnow",
+            "title": "Product Manager* \u2013 Artificial Intelligence",
+            "company": "capco",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-227461",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:30+00:00"
+        },
+        {
+            "id": 118,
+            "source": "arbeitnow",
+            "title": "Product Manager* \u2013 Artificial Intelligence",
+            "company": "capco",
+            "location": null,
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-362096",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:30+00:00"
+        },
+        {
+            "id": 211,
+            "source": "arbeitnow",
+            "title": "Principal Data Engineer",
+            "company": "Baringa",
+            "location": "Remote",
+            "is_remote": true,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+            "tags": [],
+            "posted_at": "2026-12-19T21:55:27+00:00"
+        },
+        {
+            "id": 356,
+            "source": "arbeitnow",
+            "title": "Accounts Payable Accountant",
+            "company": "Robin Radar",
+            "location": "Delft",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/accounts-payable-accountant-the-hague-220637",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:27+00:00"
+        },
+        {
+            "id": 357,
+            "source": "arbeitnow",
+            "title": "Sustainability Compliance Manager",
+            "company": "Skynrg",
+            "location": "Amsterdam",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.nl/jobs/companies/skynrg/sustainability-compliance-manager-amsterdam-192840",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:27+00:00"
+        },
+        {
+            "id": 255,
+            "source": "arbeitnow",
+            "title": "Senior back-end engineer",
+            "company": "Nabla",
+            "location": "Paris office",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-back-end-engineer-paris-208983",
+            "tags": [
+                "android",
+                "dotnet",
+                "java"
+            ],
+            "posted_at": "2026-12-19T21:40:26+00:00"
+        },
+        {
+            "id": 256,
+            "source": "arbeitnow",
+            "title": "Senior Data Engineer",
+            "company": "Orakl Oncology",
+            "location": "Villejuif",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/senior-data-engineer-villejuif-41668",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:26+00:00"
+        },
+        {
+            "id": 257,
+            "source": "arbeitnow",
+            "title": "Lead QA Engineer - BeReal",
+            "company": "BeReal",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/bereal/lead-qa-engineer-bereal-paris-264446",
+            "tags": [
+                "android"
+            ],
+            "posted_at": "2026-12-19T21:40:26+00:00"
+        },
+        {
+            "id": 258,
+            "source": "arbeitnow",
+            "title": "Senior Mobile Engineer (Monetization) - BeReal",
+            "company": "BeReal",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/bereal/senior-mobile-engineer-monetization-bereal-paris-178318",
+            "tags": [
+                "android"
+            ],
+            "posted_at": "2026-12-19T21:40:26+00:00"
+        },
+        {
+            "id": 259,
+            "source": "arbeitnow",
+            "title": "Freelance Senior Mobile Engineer (Monetization) - BeReal",
+            "company": "BeReal",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384",
+            "tags": [
+                "android"
+            ],
+            "posted_at": "2026-12-19T21:40:26+00:00"
+        },
+        {
+            "id": 212,
+            "source": "arbeitnow",
+            "title": "Registry Operations Manager",
+            "company": "Isometric",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/isometric/registry-operations-manager-london-122984",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:23+00:00"
+        },
+        {
+            "id": 260,
+            "source": "arbeitnow",
+            "title": "Senior AI Solutions Manager- Enterprise",
+            "company": "Gorgias",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/gorgias/senior-ai-solutions-manager-enterprise-paris-419338",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:23+00:00"
+        },
+        {
+            "id": 213,
+            "source": "arbeitnow",
+            "title": "Senior Data Analyst",
+            "company": "loveholidays",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-data-analyst-london-336933",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:21+00:00"
+        },
+        {
+            "id": 214,
+            "source": "arbeitnow",
+            "title": "UK Growth Lead (12-Month Fixed-Term Maternity Cover) \u2013 Countingup (d/f/m)",
+            "company": "Taxfix",
+            "location": "London",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/taxfix/uk-growth-lead-12-month-fixed-term-maternity-cover-countingup-london-440954",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:21+00:00"
+        },
+        {
+            "id": 215,
+            "source": "arbeitnow",
+            "title": "Commercial Lead UK",
+            "company": "Klim",
+            "location": "Europe | UK",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/klim/commercial-lead-uk-europe-uk-219774",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:21+00:00"
+        },
+        {
+            "id": 261,
+            "source": "arbeitnow",
+            "title": "Product Manager - Loop Sort",
+            "company": "Voodoo",
+            "location": "Paris",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-manager-loop-sort-paris-471089",
+            "tags": [
+                "dotnet"
+            ],
+            "posted_at": "2026-12-19T21:40:21+00:00"
+        },
+        {
+            "id": 216,
+            "source": "arbeitnow",
+            "title": "Sales Development Representative (French Speaking)",
+            "company": "Livekit",
+            "location": "London (Remote)",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-french-speaking-london-492430",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:20+00:00"
+        },
+        {
+            "id": 217,
+            "source": "arbeitnow",
+            "title": "Sales Development Representative (German Speaking)",
+            "company": "Livekit",
+            "location": "London (Remote)",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-german-speaking-london-99586",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:20+00:00"
+        },
+        {
+            "id": 218,
+            "source": "arbeitnow",
+            "title": "Sales Development Representative",
+            "company": "Livekit",
+            "location": "London (Remote)",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-london-121151",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:20+00:00"
+        },
+        {
+            "id": 219,
+            "source": "arbeitnow",
+            "title": "Events Manager Growth (UK Based",
+            "company": "Kyra",
+            "location": "UK",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/kyra/events-manager-growth-uk-based-205945",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:20+00:00"
+        },
+        {
+            "id": 220,
+            "source": "arbeitnow",
+            "title": "Product Builder",
+            "company": "Kyra",
+            "location": "UK",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.co.uk/jobs/companies/kyra/product-builder-uk-38363",
+            "tags": [],
+            "posted_at": "2026-12-19T21:40:20+00:00"
+        },
+        {
+            "id": 301,
+            "source": "arbeitnow",
+            "title": "Backup & Recovery Engineer",
+            "company": "SwissPeak Partners GmbH",
+            "location": "Basel, Basel-Stadt, Switzerland",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/backup-recovery-engineer-basel-188812",
+            "tags": [],
+            "posted_at": "2026-12-19T21:31:28+00:00"
+        },
+        {
+            "id": 302,
+            "source": "arbeitnow",
+            "title": "Junior Pension Fund Accountant",
+            "company": "SwissPeak Partners GmbH",
+            "location": "Gen\u00e8ve, Gen\u00e8ve, Switzerland",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/junior-pension-fund-accountant-geneve-206101",
+            "tags": [
+                "dotnet"
+            ],
+            "posted_at": "2026-12-19T21:31:28+00:00"
+        },
+        {
+            "id": 119,
+            "source": "arbeitnow",
+            "title": "Werkstudent (m/w/d)",
+            "company": "WerraEnergie GmbH",
+            "location": "Bad Salzungen, Th\u00fcringen, Deutschland",
+            "is_remote": false,
+            "url": "https://www.arbeitnow.com/jobs/companies/werraenergie-gmbh/werkstudent-bad-salzungen-480407",
+            "tags": [],
+            "posted_at": "2026-12-19T21:31:26+00:00"
+        },
+        {
+            "id": 140,
+            "source": "arbeitnow",
+            "title": "Gesch\u00e4ftsf\u00fchrung",
+            "company": "Naturschule Deutschland e.V.",
+            "location": "Berlin",
+            "is_remote": true,
+            "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+            "tags": [],
+            "posted_at": "2026-12-19T20:47:19+00:00"
+        },
+        {
+            "id": 262,
             "source": "arbeitnow",
             "title": "Liveuse TikTok Shop \u2013 Bijoux (freelance, t\u00e9l\u00e9travail)",
             "company": "Les Bijoux de Paloma",
@@ -45,7 +1011,7 @@
             "posted_at": "2026-12-19T19:09:12+00:00"
         },
         {
-            "id": 251,
+            "id": 263,
             "source": "arbeitnow",
             "title": "Product Marketing Manager (PMM) - App E-com (f/m/d)",
             "company": "Decathlontechnology",
@@ -56,7 +1022,7 @@
             "posted_at": "2026-12-19T18:55:28+00:00"
         },
         {
-            "id": 252,
+            "id": 264,
             "source": "arbeitnow",
             "title": "Digital United eCommerce - Sr Analytics Engineer (f/m/d)",
             "company": "Decathlontechnology",
@@ -67,7 +1033,7 @@
             "posted_at": "2026-12-19T18:55:28+00:00"
         },
         {
-            "id": 253,
+            "id": 265,
             "source": "arbeitnow",
             "title": "Digital Risk Analyst - Cybersecurity (f/m/d)",
             "company": "Decathlontechnology",
@@ -78,7 +1044,7 @@
             "posted_at": "2026-12-19T18:55:28+00:00"
         },
         {
-            "id": 200,
+            "id": 221,
             "source": "arbeitnow",
             "title": "Senior People Partner",
             "company": "Hearst",
@@ -89,7 +1055,7 @@
             "posted_at": "2026-12-19T18:55:27+00:00"
         },
         {
-            "id": 201,
+            "id": 222,
             "source": "arbeitnow",
             "title": "SMB Account Executive",
             "company": "Channel Sales Support Agent - Block",
@@ -100,7 +1066,7 @@
             "posted_at": "2026-12-19T18:55:26+00:00"
         },
         {
-            "id": 202,
+            "id": 223,
             "source": "arbeitnow",
             "title": "Principal Digital Insights Consultant",
             "company": "Similarweb",
@@ -111,7 +1077,7 @@
             "posted_at": "2026-12-19T18:55:26+00:00"
         },
         {
-            "id": 203,
+            "id": 224,
             "source": "arbeitnow",
             "title": "Lead Full Stack Engineer",
             "company": "Akersystems",
@@ -124,7 +1090,7 @@
             "posted_at": "2026-12-19T18:55:24+00:00"
         },
         {
-            "id": 204,
+            "id": 225,
             "source": "arbeitnow",
             "title": "Software Engineering Manager - Core Technology",
             "company": "Aisi",
@@ -135,7 +1101,7 @@
             "posted_at": "2026-12-19T18:55:24+00:00"
         },
         {
-            "id": 254,
+            "id": 266,
             "source": "arbeitnow",
             "title": "Senior Partner Account Manager - France",
             "company": "Sigmacomputing",
@@ -146,7 +1112,7 @@
             "posted_at": "2026-12-19T18:55:24+00:00"
         },
         {
-            "id": 205,
+            "id": 226,
             "source": "arbeitnow",
             "title": "Principal Threat Intel Incident Commander",
             "company": "Huntress",
@@ -157,7 +1123,7 @@
             "posted_at": "2026-12-19T18:55:23+00:00"
         },
         {
-            "id": 255,
+            "id": 267,
             "source": "arbeitnow",
             "title": "AI Engineer, Agentic Software Development",
             "company": "mirakllabs",
@@ -168,7 +1134,7 @@
             "posted_at": "2026-12-19T18:55:23+00:00"
         },
         {
-            "id": 256,
+            "id": 268,
             "source": "arbeitnow",
             "title": "AI Engineer, Agentic Software Development",
             "company": "mirakllabs",
@@ -179,229 +1145,7 @@
             "posted_at": "2026-12-19T18:55:23+00:00"
         },
         {
-            "id": 463,
-            "source": "himalayas",
-            "title": "Support Specialist, Rocket",
-            "company": "Quicken Loans",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/quicken-loans/jobs/support-specialist-rocket?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:53:33+00:00"
-        },
-        {
-            "id": 464,
-            "source": "himalayas",
-            "title": "Manufacturing Engineer- Virtual Electrical Manufacturing",
-            "company": "Ford",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/ford/jobs/manufacturing-engineer-virtual-electrical-manufacturing?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:53:17+00:00"
-        },
-        {
-            "id": 465,
-            "source": "himalayas",
-            "title": "Medicare LoB -Mid (Part A, Part B, DME)",
-            "company": "General Dynamics Information Technology",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/medicare-lob-mid-part-a-part-b-dme?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:53:08+00:00"
-        },
-        {
-            "id": 466,
-            "source": "himalayas",
-            "title": "Associate, Model Procurement Code Revision Project",
-            "company": "Partners for Public Good",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/partners-for-public-good/jobs/associate-model-procurement-code-revision-project?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:54+00:00"
-        },
-        {
-            "id": 467,
-            "source": "himalayas",
-            "title": "Associate Director, Immunology Training",
-            "company": "AbbVie",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/abbvie/jobs/associate-director-immunology-training?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:42+00:00"
-        },
-        {
-            "id": 468,
-            "source": "himalayas",
-            "title": "ML Ops  Engineer - Senior",
-            "company": "General Dynamics Information Technology",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/ml-ops-engineer-senior?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:29+00:00"
-        },
-        {
-            "id": 469,
-            "source": "himalayas",
-            "title": "Senior Digital Product Manager",
-            "company": "Danaher",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/danaher/jobs/senior-digital-product-manager?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:29+00:00"
-        },
-        {
-            "id": 470,
-            "source": "himalayas",
-            "title": "Field Service Engineer - Remote from Copenhagen area",
-            "company": "Danaher",
-            "location": "Denmark",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/danaher/jobs/field-service-engineer-remote-from-copenhagen-area?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:19+00:00"
-        },
-        {
-            "id": 471,
-            "source": "himalayas",
-            "title": "Field Service Engineer - Los Angeles, CA",
-            "company": "Danaher",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/danaher/jobs/field-service-engineer-los-angeles-ca?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:19+00:00"
-        },
-        {
-            "id": 472,
-            "source": "himalayas",
-            "title": "Satellite Analyst",
-            "company": "Leidos",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/leidos/jobs/satellite-analyst-1209845851?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:52:10+00:00"
-        },
-        {
-            "id": 473,
-            "source": "himalayas",
-            "title": "Medical Science Liaison - Obesity and Related Conditions",
-            "company": "Amgen",
-            "location": "Mexico",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/amgen/jobs/medical-science-liaison-obesity-and-related-conditions?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:57+00:00"
-        },
-        {
-            "id": 474,
-            "source": "himalayas",
-            "title": "HCP Paid Media & Activation, Manager - Obesity and Related Conditions",
-            "company": "Amgen",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/amgen/jobs/hcp-paid-media-activation-manager-obesity-and-related-conditions?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:57+00:00"
-        },
-        {
-            "id": 475,
-            "source": "himalayas",
-            "title": "Director of Business Development - Mining and Emergency Services",
-            "company": "Autocar, LLC",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/autocar-llc/jobs/director-of-business-development-mining-and-emergency-services?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:49+00:00"
-        },
-        {
-            "id": 476,
-            "source": "himalayas",
-            "title": "ICAM Engineer - Edge Services (SailPoint)",
-            "company": "General Dynamics Information Technology",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/icam-engineer-edge-services-sailpoint?utm_source=api",
-            "tags": [
-                "java"
-            ],
-            "posted_at": "2026-12-19T18:51:48+00:00"
-        },
-        {
-            "id": 477,
-            "source": "himalayas",
-            "title": "Gift Card Manager",
-            "company": "TJX",
-            "location": "United Kingdom",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/tjx/jobs/gift-card-manager?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:35+00:00"
-        },
-        {
-            "id": 478,
-            "source": "himalayas",
-            "title": "SAP Data Migration Expert (m/f/d)",
-            "company": "LEONI AG",
-            "location": "Romania",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/leoni-ag/jobs/sap-data-migration-expert-m-f-d?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:35+00:00"
-        },
-        {
-            "id": 479,
-            "source": "himalayas",
-            "title": "Consultant.e Senior SEO & GEO - Full remote H/F",
-            "company": "Ad's up Consulting",
-            "location": "France",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/ad-s-up-consulting/jobs/consultant-e-senior-seo-geo-full-remote-h-f?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:35+00:00"
-        },
-        {
-            "id": 480,
-            "source": "himalayas",
-            "title": "Product Support Lead, Rocket",
-            "company": "Quicken Loans",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/quicken-loans/jobs/product-support-lead-rocket?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:15+00:00"
-        },
-        {
-            "id": 481,
-            "source": "himalayas",
-            "title": "Grad Intern - Evidence Implementation (Summer 2027)",
-            "company": "Amgen",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/amgen/jobs/grad-intern-evidence-implementation-summer-2027?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:15+00:00"
-        },
-        {
-            "id": 482,
-            "source": "himalayas",
-            "title": "Entertainment Journalist (Internship)",
-            "company": "A.N. Publishing",
-            "location": "United States",
-            "is_remote": true,
-            "url": "https://himalayas.app/companies/a-n-publishing/jobs/entertainment-journalist-internship-6783944510?utm_source=api",
-            "tags": [],
-            "posted_at": "2026-12-19T18:51:15+00:00"
-        },
-        {
-            "id": 350,
+            "id": 358,
             "source": "arbeitnow",
             "title": "Senior People Operations Specialist",
             "company": "Poki",
@@ -412,7 +1156,7 @@
             "posted_at": "2026-12-19T18:40:19+00:00"
         },
         {
-            "id": 351,
+            "id": 359,
             "source": "arbeitnow",
             "title": "Senior Python Engineer, New Agentic Product",
             "company": "Manychat",
@@ -423,7 +1167,7 @@
             "posted_at": "2026-12-19T18:40:19+00:00"
         },
         {
-            "id": 206,
+            "id": 227,
             "source": "arbeitnow",
             "title": "AI Infrastructure Engineer",
             "company": "Delos Data",
@@ -434,7 +1178,7 @@
             "posted_at": "2026-12-19T18:40:17+00:00"
         },
         {
-            "id": 100,
+            "id": 120,
             "source": "arbeitnow",
             "title": "Lead/ Head of Sales Europe (f/m/d)",
             "company": "Upvest",
@@ -445,7 +1189,7 @@
             "posted_at": "2026-12-19T18:40:16+00:00"
         },
         {
-            "id": 101,
+            "id": 121,
             "source": "arbeitnow",
             "title": "Head of Account Management (f/m/d)",
             "company": "Upvest",
@@ -456,7 +1200,7 @@
             "posted_at": "2026-12-19T18:40:16+00:00"
         },
         {
-            "id": 207,
+            "id": 228,
             "source": "arbeitnow",
             "title": "AI Research Engineer (London)",
             "company": "Edra",
@@ -467,7 +1211,7 @@
             "posted_at": "2026-12-19T18:40:16+00:00"
         },
         {
-            "id": 208,
+            "id": 229,
             "source": "arbeitnow",
             "title": "Site Reliability Engineer (London)",
             "company": "Edra",
@@ -478,7 +1222,7 @@
             "posted_at": "2026-12-19T18:40:16+00:00"
         },
         {
-            "id": 209,
+            "id": 230,
             "source": "arbeitnow",
             "title": "Senior product manager",
             "company": "Seccl",
@@ -489,7 +1233,7 @@
             "posted_at": "2026-12-19T18:40:16+00:00"
         },
         {
-            "id": 102,
+            "id": 122,
             "source": "arbeitnow",
             "title": "Talent & People Strategy Internship (all genders)",
             "company": "Lio",
@@ -500,7 +1244,7 @@
             "posted_at": "2026-12-19T18:40:15+00:00"
         },
         {
-            "id": 210,
+            "id": 231,
             "source": "arbeitnow",
             "title": "Commercial Account Executive (EMEA)",
             "company": "Optro",
@@ -511,7 +1255,7 @@
             "posted_at": "2026-12-19T18:40:15+00:00"
         },
         {
-            "id": 211,
+            "id": 232,
             "source": "arbeitnow",
             "title": "Product Data Scientist - London",
             "company": "Conveo",
@@ -522,7 +1266,7 @@
             "posted_at": "2026-12-19T18:40:15+00:00"
         },
         {
-            "id": 212,
+            "id": 233,
             "source": "arbeitnow",
             "title": "Product Manager - London",
             "company": "Conveo",
@@ -533,7 +1277,7 @@
             "posted_at": "2026-12-19T18:40:15+00:00"
         },
         {
-            "id": 103,
+            "id": 123,
             "source": "arbeitnow",
             "title": "Clinical Implementation Manager  (m/f/d)",
             "company": "Mindpeak",
@@ -544,7 +1288,7 @@
             "posted_at": "2026-12-19T18:40:14+00:00"
         },
         {
-            "id": 104,
+            "id": 124,
             "source": "arbeitnow",
             "title": "Senior Launch Manager (f/m/x)",
             "company": "Lemon Markets",
@@ -555,7 +1299,7 @@
             "posted_at": "2026-12-19T18:40:14+00:00"
         },
         {
-            "id": 105,
+            "id": 125,
             "source": "arbeitnow",
             "title": "Senior Design Engineer, AEC (Data Centers)",
             "company": "Build",
@@ -566,7 +1310,7 @@
             "posted_at": "2026-12-19T18:40:14+00:00"
         },
         {
-            "id": 106,
+            "id": 126,
             "source": "arbeitnow",
             "title": "Product Manager \u2013 Autonomous Robots (m/f/d)",
             "company": "RobCo",
@@ -577,7 +1321,7 @@
             "posted_at": "2026-12-19T18:40:14+00:00"
         },
         {
-            "id": 213,
+            "id": 234,
             "source": "arbeitnow",
             "title": "Senior Bookkeeper - Beds, Bucks and Herts (Part-time, Self-employed)",
             "company": "The Part-Time Finance People",
@@ -588,7 +1332,7 @@
             "posted_at": "2026-12-19T18:31:31+00:00"
         },
         {
-            "id": 352,
+            "id": 360,
             "source": "arbeitnow",
             "title": "Meewerk Stage Marketing & Communicatie",
             "company": "Heras B.V.",
@@ -599,7 +1343,7 @@
             "posted_at": "2026-12-19T18:31:28+00:00"
         },
         {
-            "id": 214,
+            "id": 235,
             "source": "arbeitnow",
             "title": "Account Executive, Logistics",
             "company": "Altanaai",
@@ -610,7 +1354,7 @@
             "posted_at": "2026-12-19T15:55:28+00:00"
         },
         {
-            "id": 215,
+            "id": 236,
             "source": "arbeitnow",
             "title": "Senior Scientific Software Engineer",
             "company": "Recursionpharmaceuticals",
@@ -624,7 +1368,7 @@
             "posted_at": "2026-12-19T15:55:27+00:00"
         },
         {
-            "id": 216,
+            "id": 237,
             "source": "arbeitnow",
             "title": "Senior Scientific Software Engineer",
             "company": "Recursionpharmaceuticals",
@@ -635,7 +1379,7 @@
             "posted_at": "2026-12-19T15:55:27+00:00"
         },
         {
-            "id": 217,
+            "id": 238,
             "source": "arbeitnow",
             "title": "Senior Product Manager, Data Platform - PDEGO",
             "company": "sonymusicentertainment",
@@ -646,7 +1390,7 @@
             "posted_at": "2026-12-19T15:55:27+00:00"
         },
         {
-            "id": 218,
+            "id": 239,
             "source": "arbeitnow",
             "title": "Senior DevOps Engineer - PDEGO",
             "company": "sonymusicentertainment",
@@ -657,7 +1401,7 @@
             "posted_at": "2026-12-19T15:55:27+00:00"
         },
         {
-            "id": 257,
+            "id": 269,
             "source": "arbeitnow",
             "title": "Account Executive (12 Month Fixed-Term Contract)",
             "company": "airbnb",
@@ -668,7 +1412,7 @@
             "posted_at": "2026-12-19T15:55:27+00:00"
         },
         {
-            "id": 107,
+            "id": 127,
             "source": "arbeitnow",
             "title": "Senior Software Engineer - AI/ML",
             "company": "mitratech",
@@ -679,7 +1423,7 @@
             "posted_at": "2026-12-19T15:55:25+00:00"
         },
         {
-            "id": 219,
+            "id": 240,
             "source": "arbeitnow",
             "title": "Senior Account Director (PR & Comms)",
             "company": "Realchemistry",
@@ -690,7 +1434,7 @@
             "posted_at": "2026-12-19T15:55:24+00:00"
         },
         {
-            "id": 220,
+            "id": 241,
             "source": "arbeitnow",
             "title": "PR Associate Director (Scientific Comms)",
             "company": "Realchemistry",
@@ -701,7 +1445,7 @@
             "posted_at": "2026-12-19T15:55:24+00:00"
         },
         {
-            "id": 221,
+            "id": 242,
             "source": "arbeitnow",
             "title": "Associate Account Director (PR/Comms)",
             "company": "Realchemistry",
@@ -712,7 +1456,7 @@
             "posted_at": "2026-12-19T15:55:24+00:00"
         },
         {
-            "id": 222,
+            "id": 243,
             "source": "arbeitnow",
             "title": "Account Director (PR & Comms)",
             "company": "Realchemistry",
@@ -723,7 +1467,7 @@
             "posted_at": "2026-12-19T15:55:24+00:00"
         },
         {
-            "id": 353,
+            "id": 361,
             "source": "arbeitnow",
             "title": "Quantitative Trader",
             "company": "Blocktech",
@@ -734,7 +1478,7 @@
             "posted_at": "2026-12-19T15:40:17+00:00"
         },
         {
-            "id": 354,
+            "id": 362,
             "source": "arbeitnow",
             "title": "Junior Quantitative Trader",
             "company": "Blocktech",
@@ -745,7 +1489,7 @@
             "posted_at": "2026-12-19T15:40:17+00:00"
         },
         {
-            "id": 355,
+            "id": 363,
             "source": "arbeitnow",
             "title": "Open application: Sales Development Representative (Dutch and Spanish markets)",
             "company": "Careerstrengo",
@@ -756,7 +1500,7 @@
             "posted_at": "2026-12-19T15:40:17+00:00"
         },
         {
-            "id": 258,
+            "id": 270,
             "source": "arbeitnow",
             "title": "Senior Robotics Engineer",
             "company": "Inbolt.com",
@@ -767,7 +1511,7 @@
             "posted_at": "2026-12-19T15:40:16+00:00"
         },
         {
-            "id": 259,
+            "id": 271,
             "source": "arbeitnow",
             "title": "Lead Robotics Engineer",
             "company": "Inbolt.com",
@@ -778,7 +1522,7 @@
             "posted_at": "2026-12-19T15:40:16+00:00"
         },
         {
-            "id": 108,
+            "id": 128,
             "source": "arbeitnow",
             "title": "Instrumentation Development Embedded Engineer",
             "company": "Proxima Fusion GmbH",
@@ -789,7 +1533,7 @@
             "posted_at": "2026-12-19T15:40:15+00:00"
         },
         {
-            "id": 223,
+            "id": 244,
             "source": "arbeitnow",
             "title": "Field and Events Marketing Manager, UK",
             "company": "Ramp",
@@ -800,7 +1544,7 @@
             "posted_at": "2026-12-19T15:40:15+00:00"
         },
         {
-            "id": 224,
+            "id": 245,
             "source": "arbeitnow",
             "title": "Organic Growth Lead, International",
             "company": "Ramp",
@@ -811,7 +1555,7 @@
             "posted_at": "2026-12-19T15:40:15+00:00"
         },
         {
-            "id": 225,
+            "id": 246,
             "source": "arbeitnow",
             "title": "Paid Growth Lead, International",
             "company": "Ramp",
@@ -822,7 +1566,7 @@
             "posted_at": "2026-12-19T15:40:15+00:00"
         },
         {
-            "id": 300,
+            "id": 303,
             "source": "arbeitnow",
             "title": "Software Engineer - Orchestration",
             "company": "DeepJudge",
@@ -833,7 +1577,7 @@
             "posted_at": "2026-12-19T15:40:15+00:00"
         },
         {
-            "id": 109,
+            "id": 129,
             "source": "arbeitnow",
             "title": "Account Executive - DACH",
             "company": "Andercore",
@@ -844,7 +1588,7 @@
             "posted_at": "2026-12-19T15:40:14+00:00"
         },
         {
-            "id": 226,
+            "id": 247,
             "source": "arbeitnow",
             "title": "Operations Lead",
             "company": "Bjak",
@@ -855,7 +1599,7 @@
             "posted_at": "2026-12-19T15:40:14+00:00"
         },
         {
-            "id": 227,
+            "id": 248,
             "source": "arbeitnow",
             "title": "Operations Strategy Lead",
             "company": "Bjak",
@@ -866,7 +1610,7 @@
             "posted_at": "2026-12-19T15:40:14+00:00"
         },
         {
-            "id": 228,
+            "id": 249,
             "source": "arbeitnow",
             "title": "Operational Excellence Lead",
             "company": "Bjak",
@@ -877,29 +1621,7 @@
             "posted_at": "2026-12-19T15:40:14+00:00"
         },
         {
-            "id": 229,
-            "source": "arbeitnow",
-            "title": "Business Operations Lead",
-            "company": "Bjak",
-            "location": "United Kingdom",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/business-operations-lead-london-703",
-            "tags": [],
-            "posted_at": "2026-12-19T15:40:14+00:00"
-        },
-        {
-            "id": 230,
-            "source": "arbeitnow",
-            "title": "Head of Operations",
-            "company": "Bjak",
-            "location": "United Kingdom",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/head-of-operations-london-275931",
-            "tags": [],
-            "posted_at": "2026-12-19T15:40:14+00:00"
-        },
-        {
-            "id": 110,
+            "id": 130,
             "source": "arbeitnow",
             "title": "Fach\u00e4rztin / Facharzt f\u00fcr Allgemeinmedizin und/oder Innere Medizin (m/w/d)",
             "company": "PraxisEins",
@@ -910,7 +1632,7 @@
             "posted_at": "2026-12-19T15:40:12+00:00"
         },
         {
-            "id": 111,
+            "id": 131,
             "source": "arbeitnow",
             "title": "Mitarbeiter in der Kundenbetreuung (m,f,d)",
             "company": "Nelly Solutions",
@@ -921,29 +1643,7 @@
             "posted_at": "2026-12-19T15:40:12+00:00"
         },
         {
-            "id": 231,
-            "source": "arbeitnow",
-            "title": "Founder\u2019s Associate",
-            "company": "Condukt",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founders-associate-london-4637",
-            "tags": [],
-            "posted_at": "2026-12-19T15:40:12+00:00"
-        },
-        {
-            "id": 232,
-            "source": "arbeitnow",
-            "title": "Founding GTM Associate",
-            "company": "Condukt",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/condukt/founding-gtm-associate-london-68539",
-            "tags": [],
-            "posted_at": "2026-12-19T15:40:12+00:00"
-        },
-        {
-            "id": 260,
+            "id": 272,
             "source": "arbeitnow",
             "title": "Post-doctorante ou Post-doctorant en fondements quantiques et m\u00e9thodes alg\u00e9briques - CDD de 18 mois",
             "company": "Institut Mines-T\u00e9l\u00e9com",
@@ -976,7 +1676,7 @@
             "posted_at": "2026-12-19T14:20:07+00:00"
         },
         {
-            "id": 112,
+            "id": 132,
             "source": "arbeitnow",
             "title": "Forward Deployed Engineer (Audio & Voice AI)",
             "company": "ai-coustics",
@@ -998,7 +1698,7 @@
             "posted_at": "2026-12-19T13:40:07+00:00"
         },
         {
-            "id": 356,
+            "id": 364,
             "source": "arbeitnow",
             "title": "Cloud Platform Architect - 6 Months Contract",
             "company": "Belmont Lavan Ltd",
@@ -1009,29 +1709,7 @@
             "posted_at": "2026-12-19T13:20:19+00:00"
         },
         {
-            "id": 233,
-            "source": "arbeitnow",
-            "title": "Senior Workday HCM Lead Consultant",
-            "company": "Axle",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/axle/senior-workday-hcm-lead-consultant-london-444982",
-            "tags": [],
-            "posted_at": "2026-12-19T12:55:18+00:00"
-        },
-        {
-            "id": 234,
-            "source": "arbeitnow",
-            "title": "AI/Sharks Applied AI & Analytics (Early Careers)",
-            "company": "Sharkninjaoperatingllc",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/ai-sharks-applied-ai-analytics-early-careers-london-63637",
-            "tags": [],
-            "posted_at": "2026-12-19T12:55:17+00:00"
-        },
-        {
-            "id": 113,
+            "id": 133,
             "source": "arbeitnow",
             "title": "Senior Marketing Manager - Maternity Cover",
             "company": "Sharkninjaoperatingllc",
@@ -1042,7 +1720,7 @@
             "posted_at": "2026-12-19T12:55:16+00:00"
         },
         {
-            "id": 357,
+            "id": 365,
             "source": "arbeitnow",
             "title": "Senior Data Scientist, Supply",
             "company": "Vinteden",
@@ -1053,7 +1731,7 @@
             "posted_at": "2026-12-19T12:55:16+00:00"
         },
         {
-            "id": 114,
+            "id": 134,
             "source": "arbeitnow",
             "title": "Senior Data Scientist, Supply",
             "company": "Vinteden",
@@ -1064,7 +1742,7 @@
             "posted_at": "2026-12-19T12:55:15+00:00"
         },
         {
-            "id": 301,
+            "id": 304,
             "source": "arbeitnow",
             "title": "Senior AI Engineer",
             "company": "Rivia",
@@ -1075,7 +1753,7 @@
             "posted_at": "2026-12-19T12:40:19+00:00"
         },
         {
-            "id": 358,
+            "id": 366,
             "source": "arbeitnow",
             "title": "Staff Backend Engineer \u2013 Real-Time Video",
             "company": "Stream",
@@ -1088,7 +1766,7 @@
             "posted_at": "2026-12-19T12:40:19+00:00"
         },
         {
-            "id": 359,
+            "id": 367,
             "source": "arbeitnow",
             "title": "Freelance podcast & video producer",
             "company": "Polarsteps",
@@ -1099,7 +1777,7 @@
             "posted_at": "2026-12-19T12:40:19+00:00"
         },
         {
-            "id": 360,
+            "id": 368,
             "source": "arbeitnow",
             "title": "Senior Product Designer",
             "company": "Polarsteps",
@@ -1110,7 +1788,7 @@
             "posted_at": "2026-12-19T12:40:19+00:00"
         },
         {
-            "id": 261,
+            "id": 273,
             "source": "arbeitnow",
             "title": "Staff Engineer - Fullstack JS/TS",
             "company": "Lemlist",
@@ -1121,7 +1799,7 @@
             "posted_at": "2026-12-19T12:40:18+00:00"
         },
         {
-            "id": 302,
+            "id": 305,
             "source": "arbeitnow",
             "title": "Head of Solution Consulting R&D / Field CSO",
             "company": "Benchling",
@@ -1132,62 +1810,7 @@
             "posted_at": "2026-12-19T12:40:18+00:00"
         },
         {
-            "id": 235,
-            "source": "arbeitnow",
-            "title": "Business Development Director",
-            "company": "Instil",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/instil/business-development-director-london-68007",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:16+00:00"
-        },
-        {
-            "id": 236,
-            "source": "arbeitnow",
-            "title": "Solutions Engineer (DACH)",
-            "company": "Infisical",
-            "location": "United Kingdom",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/infisical/solutions-engineer-dach-united-kingdom-325528",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:15+00:00"
-        },
-        {
-            "id": 237,
-            "source": "arbeitnow",
-            "title": "Staff Forward Deployed Engineer",
-            "company": "Lovable",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/lovable/staff-forward-deployed-engineer-london-458408",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:15+00:00"
-        },
-        {
-            "id": 238,
-            "source": "arbeitnow",
-            "title": "Creative Technologist",
-            "company": "Lovable",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/lovable/creative-technologist-london-443765",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:15+00:00"
-        },
-        {
-            "id": 239,
-            "source": "arbeitnow",
-            "title": "Senior Finance Analytics Engineer",
-            "company": "Zilch",
-            "location": "Zilch UK",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/senior-finance-analytics-engineer-london-73941",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:15+00:00"
-        },
-        {
-            "id": 115,
+            "id": 135,
             "source": "arbeitnow",
             "title": "API Consultant - Technical Sales (m/f/d)",
             "company": "Statista",
@@ -1198,29 +1821,7 @@
             "posted_at": "2026-12-19T12:40:14+00:00"
         },
         {
-            "id": 240,
-            "source": "arbeitnow",
-            "title": "Senior Manager ABM",
-            "company": "UiPath",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/senior-manager-abm-london-225118",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:14+00:00"
-        },
-        {
-            "id": 241,
-            "source": "arbeitnow",
-            "title": "Senior Cloud Engineer - Governance",
-            "company": "Delinea",
-            "location": "Home Office (United Kingdom)",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/delinea/senior-cloud-engineer-governance-bracknell-335521",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:14+00:00"
-        },
-        {
-            "id": 303,
+            "id": 306,
             "source": "arbeitnow",
             "title": "Research Engineer, Index Intelligence",
             "company": "Exa",
@@ -1231,7 +1832,7 @@
             "posted_at": "2026-12-19T12:40:14+00:00"
         },
         {
-            "id": 304,
+            "id": 307,
             "source": "arbeitnow",
             "title": "Research Engineer, Content Understanding",
             "company": "Exa",
@@ -1242,7 +1843,7 @@
             "posted_at": "2026-12-19T12:40:14+00:00"
         },
         {
-            "id": 305,
+            "id": 308,
             "source": "arbeitnow",
             "title": "Software Engineer, Knowledge Engine \u2013 Query",
             "company": "Exa",
@@ -1253,7 +1854,7 @@
             "posted_at": "2026-12-19T12:40:14+00:00"
         },
         {
-            "id": 116,
+            "id": 136,
             "source": "arbeitnow",
             "title": "Senior Product Manager \u2013 Back Office (f/m/d)",
             "company": "Zeal Network",
@@ -1264,35 +1865,13 @@
             "posted_at": "2026-12-19T12:40:13+00:00"
         },
         {
-            "id": 117,
+            "id": 137,
             "source": "arbeitnow",
             "title": "Senior Performance Marketing Manager (f/m/d)",
             "company": "Zeal Network",
             "location": "Hamburg",
             "is_remote": false,
             "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:13+00:00"
-        },
-        {
-            "id": 242,
-            "source": "arbeitnow",
-            "title": "Sovereign AI Lead, Europe & UK",
-            "company": "Perplexity",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/perplexity/sovereign-ai-lead-europe-uk-london-423874",
-            "tags": [],
-            "posted_at": "2026-12-19T12:40:13+00:00"
-        },
-        {
-            "id": 243,
-            "source": "arbeitnow",
-            "title": "Solutions Architect, EMEA",
-            "company": "Exa",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/exa/solutions-architect-emea-london-339301",
             "tags": [],
             "posted_at": "2026-12-19T12:40:13+00:00"
         },
@@ -1423,7 +2002,7 @@
             "posted_at": "2026-12-19T12:37:54+00:00"
         },
         {
-            "id": 118,
+            "id": 138,
             "source": "arbeitnow",
             "title": "Senior Cloud Engineer Azure (m/w/d)",
             "company": "HyPlus Technology GmbH",
@@ -1436,7 +2015,7 @@
             "posted_at": "2026-12-19T12:31:27+00:00"
         },
         {
-            "id": 361,
+            "id": 369,
             "source": "arbeitnow",
             "title": "Stage of Afstuderen: Optimalisatie van Machine-inspecties",
             "company": "Voortman Steel Machinery",
@@ -1447,7 +2026,7 @@
             "posted_at": "2026-12-19T12:31:27+00:00"
         },
         {
-            "id": 362,
+            "id": 370,
             "source": "arbeitnow",
             "title": "Stage of Afstuderen: Toepassing van Augmented Reality",
             "company": "Voortman Steel Machinery",
@@ -1458,7 +2037,7 @@
             "posted_at": "2026-12-19T12:31:27+00:00"
         },
         {
-            "id": 119,
+            "id": 139,
             "source": "arbeitnow",
             "title": "Testingenieur (m/w/d) Vibration Testing",
             "company": "encontec GmbH",
@@ -1469,7 +2048,7 @@
             "posted_at": "2026-12-19T12:31:25+00:00"
         },
         {
-            "id": 363,
+            "id": 371,
             "source": "arbeitnow",
             "title": "Manager CTO Office",
             "company": "Athora Netherlands",
@@ -1480,7 +2059,7 @@
             "posted_at": "2026-12-19T12:31:24+00:00"
         },
         {
-            "id": 262,
+            "id": 274,
             "source": "arbeitnow",
             "title": "Responsable Grands Comptes France (H/F)",
             "company": "Hamelin",
@@ -1489,17 +2068,6 @@
             "url": "https://www.arbeitnow.fr/jobs/companies/hamelin/responsable-grands-comptes-france-h-f-chilly-mazarin-239226",
             "tags": [],
             "posted_at": "2026-12-19T12:31:22+00:00"
-        },
-        {
-            "id": 120,
-            "source": "arbeitnow",
-            "title": "Gesch\u00e4ftsf\u00fchrung",
-            "company": "Naturschule Deutschland e.V.",
-            "location": "Berlin",
-            "is_remote": true,
-            "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-            "tags": [],
-            "posted_at": "2026-12-19T12:30:45+00:00"
         },
         {
             "id": 410,
@@ -1976,7 +2544,7 @@
             "posted_at": "2026-12-19T11:40:07+00:00"
         },
         {
-            "id": 263,
+            "id": 275,
             "source": "arbeitnow",
             "title": "Data Center Architect",
             "company": "Uni Systems",
@@ -1987,7 +2555,7 @@
             "posted_at": "2026-12-19T11:20:11+00:00"
         },
         {
-            "id": 264,
+            "id": 276,
             "source": "arbeitnow",
             "title": "Site Reliability Engineer / Linux Systems Engineer",
             "company": "Intetics 2",
@@ -1998,7 +2566,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 265,
+            "id": 277,
             "source": "arbeitnow",
             "title": "NLP / Generative AI Engineer (English and French)",
             "company": "Intetics 2",
@@ -2009,7 +2577,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 266,
+            "id": 278,
             "source": "arbeitnow",
             "title": "MLOps Engineer (English and French)",
             "company": "Intetics 2",
@@ -2020,7 +2588,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 267,
+            "id": 279,
             "source": "arbeitnow",
             "title": "ML Engineer / AI Architect (English and French)",
             "company": "Intetics 2",
@@ -2031,7 +2599,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 268,
+            "id": 280,
             "source": "arbeitnow",
             "title": "Frontend Developer (Data Visualisation) (English and French)",
             "company": "Intetics 2",
@@ -2042,7 +2610,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 269,
+            "id": 281,
             "source": "arbeitnow",
             "title": "Data Scientist (AI/ML) (English and French)",
             "company": "Intetics 2",
@@ -2053,7 +2621,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 270,
+            "id": 282,
             "source": "arbeitnow",
             "title": "Data Scientist",
             "company": "Intetics 2",
@@ -2064,7 +2632,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 271,
+            "id": 283,
             "source": "arbeitnow",
             "title": "Data Engineer (English and French)",
             "company": "Intetics 2",
@@ -2075,7 +2643,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 272,
+            "id": 284,
             "source": "arbeitnow",
             "title": "Data Architect (English and French)",
             "company": "Intetics 2",
@@ -2086,7 +2654,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 273,
+            "id": 285,
             "source": "arbeitnow",
             "title": "BI Architect / Analytics Solution Architect",
             "company": "Intetics 2",
@@ -2097,7 +2665,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 274,
+            "id": 286,
             "source": "arbeitnow",
             "title": "Analytics Engineer / BI Developer (English and French)",
             "company": "Intetics 2",
@@ -2108,7 +2676,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 275,
+            "id": 287,
             "source": "arbeitnow",
             "title": "AI Ethics / Responsible AI Expert (English and French)",
             "company": "Intetics 2",
@@ -2119,7 +2687,7 @@
             "posted_at": "2026-12-19T11:20:08+00:00"
         },
         {
-            "id": 121,
+            "id": 141,
             "source": "arbeitnow",
             "title": "Founding Advisor (m/w/d) Einkaufsdienstleistung \u2013 Freie Mitarbeit, remote",
             "company": "Peters und Partner",
@@ -2141,7 +2709,7 @@
             "posted_at": "2026-12-19T11:00:32+00:00"
         },
         {
-            "id": 122,
+            "id": 142,
             "source": "arbeitnow",
             "title": "Trainee - Planungsingenieur:in Fernw\u00e4rme",
             "company": "Ingenieurb\u00fcro Fokus Versorgung GmbH",
@@ -2152,18 +2720,7 @@
             "posted_at": "2026-12-19T10:00:44+00:00"
         },
         {
-            "id": 244,
-            "source": "arbeitnow",
-            "title": "Director, Field Sales Enablement EMEA",
-            "company": "Rubrik",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/rubrik/director-field-sales-enablement-emea-london-1641",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:17+00:00"
-        },
-        {
-            "id": 276,
+            "id": 288,
             "source": "arbeitnow",
             "title": "Account Executive - France",
             "company": "Rubrik",
@@ -2174,7 +2731,7 @@
             "posted_at": "2026-12-19T09:55:17+00:00"
         },
         {
-            "id": 277,
+            "id": 289,
             "source": "arbeitnow",
             "title": "Strategic Account Executive - France",
             "company": "Dragos",
@@ -2185,62 +2742,7 @@
             "posted_at": "2026-12-19T09:55:15+00:00"
         },
         {
-            "id": 245,
-            "source": "arbeitnow",
-            "title": "Senior Product Manager, Vertical Search",
-            "company": "Tavily",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/tavily/senior-product-manager-vertical-search-london-396335",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:14+00:00"
-        },
-        {
-            "id": 246,
-            "source": "arbeitnow",
-            "title": "Senior Product Manager, Search Infrastructure",
-            "company": "Tavily",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/tavily/senior-product-manager-search-infrastructure-london-244745",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:14+00:00"
-        },
-        {
-            "id": 247,
-            "source": "arbeitnow",
-            "title": "Senior Solutions/Sales Engineer",
-            "company": "Staffbase",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/staffbase/senior-solutions-sales-engineer-london-284266",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:14+00:00"
-        },
-        {
-            "id": 248,
-            "source": "arbeitnow",
-            "title": "Software Engineer - ML Infrastructure",
-            "company": "Epicgames",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/software-engineer-ml-infrastructure-london-271654",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:14+00:00"
-        },
-        {
-            "id": 249,
-            "source": "arbeitnow",
-            "title": "ML Engineer, Memory",
-            "company": "Epicgames",
-            "location": "London",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-memory-london-150512",
-            "tags": [],
-            "posted_at": "2026-12-19T09:55:13+00:00"
-        },
-        {
-            "id": 123,
+            "id": 143,
             "source": "arbeitnow",
             "title": "Junior Implementation Associate \u2013 Phone Assistant (x/f/m)",
             "company": "Doctolib",
@@ -2251,7 +2753,7 @@
             "posted_at": "2026-12-19T09:40:24+00:00"
         },
         {
-            "id": 124,
+            "id": 144,
             "source": "arbeitnow",
             "title": "Junior Technical Onboarding Engineer \u2013 AI Phone Assistant (x/f/m)",
             "company": "Doctolib",
@@ -2262,7 +2764,7 @@
             "posted_at": "2026-12-19T09:40:24+00:00"
         },
         {
-            "id": 125,
+            "id": 145,
             "source": "arbeitnow",
             "title": "Product Manager Identity and Access Management (x/f/m)",
             "company": "Doctolib",
@@ -2273,7 +2775,7 @@
             "posted_at": "2026-12-19T09:40:24+00:00"
         },
         {
-            "id": 278,
+            "id": 290,
             "source": "arbeitnow",
             "title": "Account Executive - Chamb\u00e9ry (x/f/m)",
             "company": "Doctolib",
@@ -2284,7 +2786,7 @@
             "posted_at": "2026-12-19T09:40:17+00:00"
         },
         {
-            "id": 279,
+            "id": 291,
             "source": "arbeitnow",
             "title": "Business Developer - Amiens (x/f/m)",
             "company": "Doctolib",
@@ -2295,7 +2797,7 @@
             "posted_at": "2026-12-19T09:40:17+00:00"
         },
         {
-            "id": 364,
+            "id": 372,
             "source": "arbeitnow",
             "title": "Sales Development Representative, Iberia",
             "company": "Horizon3Ai",
@@ -2306,7 +2808,7 @@
             "posted_at": "2026-12-19T09:40:15+00:00"
         },
         {
-            "id": 365,
+            "id": 373,
             "source": "arbeitnow",
             "title": "Sales Development Representative, France",
             "company": "Horizon3Ai",
@@ -2317,7 +2819,7 @@
             "posted_at": "2026-12-19T09:40:15+00:00"
         },
         {
-            "id": 366,
+            "id": 374,
             "source": "arbeitnow",
             "title": "Sales Development Representative, META",
             "company": "Horizon3Ai",
@@ -2328,7 +2830,7 @@
             "posted_at": "2026-12-19T09:40:15+00:00"
         },
         {
-            "id": 126,
+            "id": 146,
             "source": "arbeitnow",
             "title": "Sr. Talent Partner \ud83c\udde9\ud83c\uddea",
             "company": "pplwise",
@@ -2339,7 +2841,7 @@
             "posted_at": "2026-12-19T09:40:13+00:00"
         },
         {
-            "id": 280,
+            "id": 292,
             "source": "arbeitnow",
             "title": "Territory Account Executive - Iberia, Enterprise",
             "company": "Monday.com",
@@ -2350,7 +2852,7 @@
             "posted_at": "2026-12-19T09:40:13+00:00"
         },
         {
-            "id": 306,
+            "id": 309,
             "source": "arbeitnow",
             "title": "Sales Engineer",
             "company": "Eh Energy",
@@ -2361,7 +2863,7 @@
             "posted_at": "2026-12-19T09:40:13+00:00"
         },
         {
-            "id": 367,
+            "id": 375,
             "source": "arbeitnow",
             "title": "Enterprise Account Executive - BeNeLux",
             "company": "Monday.com",
@@ -2372,7 +2874,7 @@
             "posted_at": "2026-12-19T09:40:13+00:00"
         },
         {
-            "id": 368,
+            "id": 376,
             "source": "arbeitnow",
             "title": "Partner Growth Manager - North Europe",
             "company": "Monday.com",
@@ -2383,7 +2885,7 @@
             "posted_at": "2026-12-19T09:40:13+00:00"
         },
         {
-            "id": 127,
+            "id": 147,
             "source": "arbeitnow",
             "title": "Director of Performance Marketing \u2013 Social, Display and Video",
             "company": "Getyourguide",
@@ -2394,7 +2896,7 @@
             "posted_at": "2026-12-19T09:40:12+00:00"
         },
         {
-            "id": 128,
+            "id": 148,
             "source": "arbeitnow",
             "title": "Senior Technical Success Manager",
             "company": "Snyk",
@@ -2405,7 +2907,7 @@
             "posted_at": "2026-12-19T09:40:12+00:00"
         },
         {
-            "id": 129,
+            "id": 149,
             "source": "arbeitnow",
             "title": "Account Manager, Mid-Market",
             "company": "Monday.com",
@@ -2416,7 +2918,7 @@
             "posted_at": "2026-12-19T09:40:12+00:00"
         },
         {
-            "id": 130,
+            "id": 150,
             "source": "arbeitnow",
             "title": "Steuerfachangestellter oder Steuerfachwirt in Voll- oder Teilzeit (m/w/d)",
             "company": "Vogel",
@@ -2427,7 +2929,7 @@
             "posted_at": "2026-12-19T09:40:11+00:00"
         },
         {
-            "id": 369,
+            "id": 377,
             "source": "arbeitnow",
             "title": "Senior consultant financi\u00ebn overheid",
             "company": "Berenschot Groep B.V.",
@@ -2438,7 +2940,7 @@
             "posted_at": "2026-12-19T09:31:49+00:00"
         },
         {
-            "id": 131,
+            "id": 151,
             "source": "arbeitnow",
             "title": "Landwirt / Feldbau Manager / Teamleiter Pflanzenproduktion (m/w/d) im Gem\u00fcseanbau",
             "company": "Wimex-Gruppe",
@@ -2449,7 +2951,7 @@
             "posted_at": "2026-12-19T09:31:48+00:00"
         },
         {
-            "id": 370,
+            "id": 378,
             "source": "arbeitnow",
             "title": "Senior Regiebegeleider |Ouderen | 28 uur | Waterlandlaan 122 | Purmerend",
             "company": "Prinsenstichting",
@@ -2460,7 +2962,7 @@
             "posted_at": "2026-12-19T09:31:48+00:00"
         },
         {
-            "id": 132,
+            "id": 152,
             "source": "arbeitnow",
             "title": "Working student SAP CoC  (m/f/d)",
             "company": "SGB-SMIT Group",
@@ -2471,7 +2973,7 @@
             "posted_at": "2026-12-19T09:31:42+00:00"
         },
         {
-            "id": 133,
+            "id": 153,
             "source": "arbeitnow",
             "title": "Produktmanager / Qualit\u00e4tsmanager (m/w/d)",
             "company": "Armstark Handels-GmbH",
@@ -2482,7 +2984,7 @@
             "posted_at": "2026-12-19T09:31:42+00:00"
         },
         {
-            "id": 134,
+            "id": 154,
             "source": "arbeitnow",
             "title": "Leitende:r Planungsingenieur:in Fernw\u00e4rme (m/w/d)",
             "company": "Ingenieurb\u00fcro Fokus Versorgung GmbH",
@@ -2504,7 +3006,7 @@
             "posted_at": "2026-12-19T07:04:30+00:00"
         },
         {
-            "id": 135,
+            "id": 155,
             "source": "arbeitnow",
             "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
             "company": "Tipico",
@@ -2515,7 +3017,7 @@
             "posted_at": "2026-12-19T07:00:45+00:00"
         },
         {
-            "id": 136,
+            "id": 156,
             "source": "arbeitnow",
             "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
             "company": "Tipico",
@@ -2526,7 +3028,7 @@
             "posted_at": "2026-12-19T07:00:45+00:00"
         },
         {
-            "id": 137,
+            "id": 157,
             "source": "arbeitnow",
             "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
             "company": "Tipico",
@@ -2537,7 +3039,7 @@
             "posted_at": "2026-12-19T07:00:45+00:00"
         },
         {
-            "id": 138,
+            "id": 158,
             "source": "arbeitnow",
             "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
             "company": "Tipico",
@@ -2548,7 +3050,7 @@
             "posted_at": "2026-12-19T07:00:45+00:00"
         },
         {
-            "id": 139,
+            "id": 159,
             "source": "arbeitnow",
             "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
             "company": "Tipico",
@@ -2570,7 +3072,7 @@
             "posted_at": "2026-12-19T06:58:44+00:00"
         },
         {
-            "id": 140,
+            "id": 160,
             "source": "arbeitnow",
             "title": "Senior Editor",
             "company": "humanrightswatch",
@@ -2581,7 +3083,7 @@
             "posted_at": "2026-12-19T06:55:19+00:00"
         },
         {
-            "id": 371,
+            "id": 379,
             "source": "arbeitnow",
             "title": "Studio Director",
             "company": "Suitsupply",
@@ -2592,7 +3094,7 @@
             "posted_at": "2026-12-19T06:55:19+00:00"
         },
         {
-            "id": 372,
+            "id": 380,
             "source": "arbeitnow",
             "title": "Junior Product Manager \u2013 IT Fulfillment",
             "company": "Suitsupply",
@@ -2625,7 +3127,7 @@
             "posted_at": "2026-12-19T06:47:34+00:00"
         },
         {
-            "id": 141,
+            "id": 161,
             "source": "arbeitnow",
             "title": "Staff Engineer | Voyagu",
             "company": "Hirehire",
@@ -2638,7 +3140,7 @@
             "posted_at": "2026-12-19T06:40:28+00:00"
         },
         {
-            "id": 142,
+            "id": 162,
             "source": "arbeitnow",
             "title": "Sales Lead - Therapy Academy Network (all genders)",
             "company": "Sunday Natural",
@@ -2649,7 +3151,7 @@
             "posted_at": "2026-12-19T06:40:27+00:00"
         },
         {
-            "id": 281,
+            "id": 293,
             "source": "arbeitnow",
             "title": "Talent Acquisition Specialist",
             "company": "ILLUIN Technology",
@@ -2660,7 +3162,7 @@
             "posted_at": "2026-12-19T06:40:19+00:00"
         },
         {
-            "id": 373,
+            "id": 381,
             "source": "arbeitnow",
             "title": "Senior Product Marketing Manager",
             "company": "Datasnipper",
@@ -2671,7 +3173,7 @@
             "posted_at": "2026-12-19T06:40:18+00:00"
         },
         {
-            "id": 143,
+            "id": 163,
             "source": "arbeitnow",
             "title": "Forward Deployed Engineer",
             "company": "Sanovio",
@@ -2682,7 +3184,7 @@
             "posted_at": "2026-12-19T06:40:17+00:00"
         },
         {
-            "id": 144,
+            "id": 164,
             "source": "arbeitnow",
             "title": "Head of Infrastructure (GPU Fleet)",
             "company": "Lyceum",
@@ -2693,7 +3195,7 @@
             "posted_at": "2026-12-19T06:40:16+00:00"
         },
         {
-            "id": 145,
+            "id": 165,
             "source": "arbeitnow",
             "title": "Outbound Lead - B2C",
             "company": "Stackfuel",
@@ -2704,7 +3206,7 @@
             "posted_at": "2026-12-19T06:40:15+00:00"
         },
         {
-            "id": 146,
+            "id": 166,
             "source": "arbeitnow",
             "title": "Career Coach (all genders)",
             "company": "Stackfuel",
@@ -2715,7 +3217,7 @@
             "posted_at": "2026-12-19T06:40:15+00:00"
         },
         {
-            "id": 282,
+            "id": 294,
             "source": "arbeitnow",
             "title": "Customer Care Agent \u2013 R\u00e9clamations clients - France",
             "company": "Qonto",
@@ -2726,7 +3228,7 @@
             "posted_at": "2026-12-19T06:40:13+00:00"
         },
         {
-            "id": 374,
+            "id": 382,
             "source": "arbeitnow",
             "title": "Senior Backend Engineer",
             "company": "Tebi",
@@ -2740,7 +3242,7 @@
             "posted_at": "2026-12-19T06:40:12+00:00"
         },
         {
-            "id": 283,
+            "id": 295,
             "source": "arbeitnow",
             "title": "INTESCIA - Responsable commercial / Account Executive - tertiaire (H/F) - CDI",
             "company": "INTESCIA GROUP",
@@ -2751,7 +3253,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 284,
+            "id": 296,
             "source": "arbeitnow",
             "title": "INTESCIA - Responsable commercial / Account Executive - Construction et BTP (H/F) - CDI",
             "company": "INTESCIA GROUP",
@@ -2762,7 +3264,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 285,
+            "id": 297,
             "source": "arbeitnow",
             "title": "INTESCIA - Responsable commercial / Account Executive - Immobilier et services aux territoires (H/F) - CDI",
             "company": "INTESCIA GROUP",
@@ -2773,7 +3275,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 286,
+            "id": 298,
             "source": "arbeitnow",
             "title": "INTESCIA - Senior RevOps (H/F) - CDI",
             "company": "INTESCIA GROUP",
@@ -2784,7 +3286,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 287,
+            "id": 299,
             "source": "arbeitnow",
             "title": "Stage: Maintenance industrielle (F/H)",
             "company": "HEMERIA",
@@ -2795,7 +3297,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 375,
+            "id": 383,
             "source": "arbeitnow",
             "title": "Chief of Staff",
             "company": "Vitestro",
@@ -2806,7 +3308,7 @@
             "posted_at": "2026-12-19T06:31:52+00:00"
         },
         {
-            "id": 147,
+            "id": 167,
             "source": "arbeitnow",
             "title": "Intern (m/f/d) Solution Management - AI & Emerging Technologies",
             "company": "Primion Technology GmbH",
@@ -2817,7 +3319,7 @@
             "posted_at": "2026-12-19T06:31:44+00:00"
         },
         {
-            "id": 148,
+            "id": 168,
             "source": "arbeitnow",
             "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
             "company": "Natuvion GmbH",
@@ -2830,7 +3332,7 @@
             "posted_at": "2026-12-19T06:31:43+00:00"
         },
         {
-            "id": 149,
+            "id": 169,
             "source": "arbeitnow",
             "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
             "company": "Natuvion GmbH",
@@ -2843,7 +3345,7 @@
             "posted_at": "2026-12-19T06:31:43+00:00"
         },
         {
-            "id": 376,
+            "id": 384,
             "source": "arbeitnow",
             "title": "Senior Projectleider LED-verlichting | Hendrik-Ido-Ambacht",
             "company": "VDK Groep B.V.",
@@ -2854,7 +3356,7 @@
             "posted_at": "2026-12-19T06:31:43+00:00"
         },
         {
-            "id": 377,
+            "id": 385,
             "source": "arbeitnow",
             "title": "Werkstudent ESG & Data | Den Haag / Zwolle / Eindhoven | 16\u201324 uur",
             "company": "VDK Groep B.V.",
@@ -2865,7 +3367,7 @@
             "posted_at": "2026-12-19T06:31:43+00:00"
         },
         {
-            "id": 150,
+            "id": 170,
             "source": "arbeitnow",
             "title": "Investor Reporting Fund Investments",
             "company": "coni+partner AG",
@@ -2876,7 +3378,7 @@
             "posted_at": "2026-12-19T06:30:45+00:00"
         },
         {
-            "id": 151,
+            "id": 171,
             "source": "arbeitnow",
             "title": "Quantitative Finance Officer | Risk, Performance Reporting",
             "company": "coni+partner AG",
@@ -2887,7 +3389,7 @@
             "posted_at": "2026-12-19T06:30:45+00:00"
         },
         {
-            "id": 307,
+            "id": 310,
             "source": "arbeitnow",
             "title": "Lead Senior IT Auditor | AI, Cyber and IT-Operational Risk",
             "company": "coni+partner AG",
@@ -2898,7 +3400,7 @@
             "posted_at": "2026-12-19T06:30:45+00:00"
         },
         {
-            "id": 308,
+            "id": 311,
             "source": "arbeitnow",
             "title": "Manager IT Group Auditor Cybersecurity and Tech Controls",
             "company": "coni+partner AG",
@@ -2909,7 +3411,7 @@
             "posted_at": "2026-12-19T06:30:45+00:00"
         },
         {
-            "id": 309,
+            "id": 312,
             "source": "arbeitnow",
             "title": "Senior Cloud & DevOps Engineer",
             "company": "Crypto Finance",
@@ -2922,7 +3424,7 @@
             "posted_at": "2026-12-19T06:20:10+00:00"
         },
         {
-            "id": 310,
+            "id": 313,
             "source": "arbeitnow",
             "title": "Senior Group Internal Auditor Private Banking",
             "company": "coni+partner AG",
@@ -2933,7 +3435,7 @@
             "posted_at": "2026-12-19T06:00:44+00:00"
         },
         {
-            "id": 311,
+            "id": 314,
             "source": "arbeitnow",
             "title": "Spezialist Bewertung Investment Portfolio",
             "company": "coni+partner AG",
@@ -2944,7 +3446,7 @@
             "posted_at": "2026-12-19T06:00:44+00:00"
         },
         {
-            "id": 312,
+            "id": 315,
             "source": "arbeitnow",
             "title": "Lead IT Auditor Manager Bank VP",
             "company": "coni+partner AG",
@@ -2955,7 +3457,7 @@
             "posted_at": "2026-12-19T06:00:44+00:00"
         },
         {
-            "id": 313,
+            "id": 316,
             "source": "arbeitnow",
             "title": "Lead Group Internal Auditor Banking",
             "company": "coni+partner AG",
@@ -2966,73 +3468,29 @@
             "posted_at": "2026-12-19T06:00:44+00:00"
         },
         {
-            "id": 288,
-            "source": "arbeitnow",
-            "title": "Sp\u00e9cialiste Assurance Qualit\u00e9 SI /Data Integrity H/F",
-            "company": "Excelya",
-            "location": "Orl\u00e9ans, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/excelya/specialiste-assurance-qualite-si-data-integrity-h-f-orleans-157006",
+            "id": 1,
+            "source": "remoteok",
+            "title": "Enterprise Account Executive - United Kingdom",
+            "company": "ClickHouse",
+            "location": "UK Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
             "tags": [],
-            "posted_at": "2026-12-19T05:20:17+00:00"
+            "posted_at": "2026-12-19T04:20:06+00:00"
         },
         {
-            "id": 289,
-            "source": "arbeitnow",
-            "title": "Sp\u00e9cialiste Assurance Qualit\u00e9 SI /Data Integrity H/F",
-            "company": "Excelya",
-            "location": "Gidy, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/excelya/specialiste-assurance-qualite-si-data-integrity-h-f-gidy-87478",
+            "id": 2,
+            "source": "remoteok",
+            "title": "Strategic Account Executive - United Kingdom",
+            "company": "ClickHouse",
+            "location": "UK Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
             "tags": [],
-            "posted_at": "2026-12-19T05:20:17+00:00"
+            "posted_at": "2026-12-19T04:00:07+00:00"
         },
         {
-            "id": 290,
-            "source": "arbeitnow",
-            "title": "Ing\u00e9nieur Am\u00e9lioration Continue & Performance Industrielle H/F",
-            "company": "Excelya",
-            "location": "Toulouse, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/excelya/ingenieur-amelioration-continue-performance-industrielle-h-f-toulouse-406256",
-            "tags": [],
-            "posted_at": "2026-12-19T05:20:17+00:00"
-        },
-        {
-            "id": 291,
-            "source": "arbeitnow",
-            "title": "Expert Assurance Qualit\u00e9 - Qualification & Validation Biopharmaceutique H/F",
-            "company": "Excelya",
-            "location": "Lyon, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/excelya/expert-assurance-qualite-qualification-validation-biopharmaceutique-h-f-lyon-380995",
-            "tags": [],
-            "posted_at": "2026-12-19T05:20:17+00:00"
-        },
-        {
-            "id": 292,
-            "source": "arbeitnow",
-            "title": "Expert Assurance Qualit\u00e9 - Qualification & Validation Biopharmaceutique H/F",
-            "company": "Excelya",
-            "location": "Jonage, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/excelya/expert-assurance-qualite-qualification-validation-biopharmaceutique-h-f-jonage-231430",
-            "tags": [],
-            "posted_at": "2026-12-19T05:20:17+00:00"
-        },
-        {
-            "id": 293,
-            "source": "arbeitnow",
-            "title": "Trade Marketing & Data Intern (F/H)",
-            "company": "Withings",
-            "location": "Issy-les-Moulineaux, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/withings/trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
-            "tags": [],
-            "posted_at": "2026-12-19T05:20:05+00:00"
-        },
-        {
-            "id": 152,
+            "id": 172,
             "source": "arbeitnow",
             "title": "Senior Account Executive - Enterprise Sales",
             "company": "newrelic",
@@ -3043,7 +3501,7 @@
             "posted_at": "2026-12-19T03:55:18+00:00"
         },
         {
-            "id": 153,
+            "id": 173,
             "source": "arbeitnow",
             "title": "Freelance Brand Designer \u2013 AI Training",
             "company": "Humansignal",
@@ -3054,29 +3512,7 @@
             "posted_at": "2026-12-19T03:55:17+00:00"
         },
         {
-            "id": 294,
-            "source": "arbeitnow",
-            "title": "Manager I, Engineering \u2013 Runtime Security Sensor",
-            "company": "Datadog",
-            "location": "Paris",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-runtime-security-sensor-paris-165428",
-            "tags": [],
-            "posted_at": "2026-12-19T03:55:16+00:00"
-        },
-        {
-            "id": 295,
-            "source": "arbeitnow",
-            "title": "Manager I, Engineering - Error Tracking",
-            "company": "Datadog",
-            "location": "Paris",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-error-tracking-paris-5070",
-            "tags": [],
-            "posted_at": "2026-12-19T03:55:16+00:00"
-        },
-        {
-            "id": 378,
+            "id": 386,
             "source": "arbeitnow",
             "title": "Senior Partner Manager - Channels (Central EMEA)",
             "company": "Datadog",
@@ -3087,7 +3523,7 @@
             "posted_at": "2026-12-19T03:55:16+00:00"
         },
         {
-            "id": 154,
+            "id": 174,
             "source": "arbeitnow",
             "title": "Senior Partner Manager - Channels (Central EMEA)",
             "company": "Datadog",
@@ -3098,7 +3534,7 @@
             "posted_at": "2026-12-19T03:55:15+00:00"
         },
         {
-            "id": 155,
+            "id": 175,
             "source": "arbeitnow",
             "title": "SDR Greece (all genders)",
             "company": "Holidu",
@@ -3109,7 +3545,7 @@
             "posted_at": "2026-12-19T03:40:23+00:00"
         },
         {
-            "id": 156,
+            "id": 176,
             "source": "arbeitnow",
             "title": "Solutions Architect - Germany",
             "company": "Clickhouse",
@@ -3120,7 +3556,7 @@
             "posted_at": "2026-12-19T03:40:23+00:00"
         },
         {
-            "id": 157,
+            "id": 177,
             "source": "arbeitnow",
             "title": "Commercial Account Executive - Germany",
             "company": "Clickhouse",
@@ -3131,7 +3567,7 @@
             "posted_at": "2026-12-19T03:40:23+00:00"
         },
         {
-            "id": 158,
+            "id": 178,
             "source": "arbeitnow",
             "title": "Langfuse - Senior Cloud Infra Engineer",
             "company": "Clickhouse",
@@ -3142,18 +3578,7 @@
             "posted_at": "2026-12-19T03:40:22+00:00"
         },
         {
-            "id": 296,
-            "source": "arbeitnow",
-            "title": "Solutions Architect - France",
-            "company": "Clickhouse",
-            "location": "France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/clickhouse/solutions-architect-france-paris-269727",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:18+00:00"
-        },
-        {
-            "id": 379,
+            "id": 387,
             "source": "arbeitnow",
             "title": "Cloud QA Engineer",
             "company": "Clickhouse",
@@ -3164,7 +3589,7 @@
             "posted_at": "2026-12-19T03:40:18+00:00"
         },
         {
-            "id": 380,
+            "id": 388,
             "source": "arbeitnow",
             "title": "Engineering Manager - ClickPipes Platform",
             "company": "Clickhouse",
@@ -3175,7 +3600,7 @@
             "posted_at": "2026-12-19T03:40:18+00:00"
         },
         {
-            "id": 381,
+            "id": 389,
             "source": "arbeitnow",
             "title": "Enterprise Account Executive - Netherlands",
             "company": "Clickhouse",
@@ -3186,7 +3611,7 @@
             "posted_at": "2026-12-19T03:40:18+00:00"
         },
         {
-            "id": 382,
+            "id": 390,
             "source": "arbeitnow",
             "title": "Solutions Architect - Netherlands",
             "company": "Clickhouse",
@@ -3197,7 +3622,7 @@
             "posted_at": "2026-12-19T03:40:18+00:00"
         },
         {
-            "id": 159,
+            "id": 179,
             "source": "arbeitnow",
             "title": "Field Sales Engineer, Automotive OEM & Tier1 (m/w/d)",
             "company": "Distance Technologies",
@@ -3208,18 +3633,7 @@
             "posted_at": "2026-12-19T03:40:17+00:00"
         },
         {
-            "id": 297,
-            "source": "arbeitnow",
-            "title": "Implementation Manager / Chef.fe de Projet D\u00e9ploiement Technique e-sant\u00e9",
-            "company": "Lifen",
-            "location": "Paris",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/lifen/implementation-manager-cheffe-de-projet-deploiement-technique-e-sante-paris-102324",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:17+00:00"
-        },
-        {
-            "id": 383,
+            "id": 391,
             "source": "arbeitnow",
             "title": "Global Event Marketing Manager",
             "company": "Mollie",
@@ -3230,7 +3644,7 @@
             "posted_at": "2026-12-19T03:40:17+00:00"
         },
         {
-            "id": 384,
+            "id": 392,
             "source": "arbeitnow",
             "title": "Platform Partner Manager",
             "company": "Mollie",
@@ -3241,7 +3655,7 @@
             "posted_at": "2026-12-19T03:40:17+00:00"
         },
         {
-            "id": 385,
+            "id": 393,
             "source": "arbeitnow",
             "title": "Service Desk Technician",
             "company": "Mollie",
@@ -3252,18 +3666,7 @@
             "posted_at": "2026-12-19T03:40:17+00:00"
         },
         {
-            "id": 298,
-            "source": "arbeitnow",
-            "title": "Sales Account Executive",
-            "company": "Everfield",
-            "location": "France - Remote",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/everfield/sales-account-executive-paris-318020",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:16+00:00"
-        },
-        {
-            "id": 386,
+            "id": 394,
             "source": "arbeitnow",
             "title": "Enterprise Account Executive III - Netherlands",
             "company": "Camunda",
@@ -3274,7 +3677,7 @@
             "posted_at": "2026-12-19T03:40:16+00:00"
         },
         {
-            "id": 387,
+            "id": 395,
             "source": "arbeitnow",
             "title": "Technical Account Manager - Benelux",
             "company": "Camunda",
@@ -3288,7 +3691,7 @@
             "posted_at": "2026-12-19T03:40:16+00:00"
         },
         {
-            "id": 160,
+            "id": 180,
             "source": "arbeitnow",
             "title": "Business Operations Manager",
             "company": "Black Forest Labs",
@@ -3299,7 +3702,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 161,
+            "id": 181,
             "source": "arbeitnow",
             "title": "Systems Engineer (MBSE)",
             "company": "The Exploration Company",
@@ -3310,7 +3713,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 162,
+            "id": 182,
             "source": "arbeitnow",
             "title": "Senior MAIT Electrical and Test Engineer",
             "company": "The Exploration Company",
@@ -3321,7 +3724,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 163,
+            "id": 183,
             "source": "arbeitnow",
             "title": "AIT Electrical/Harness Technician",
             "company": "The Exploration Company",
@@ -3332,7 +3735,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 164,
+            "id": 184,
             "source": "arbeitnow",
             "title": "MAIT Electrical and Test Engineer",
             "company": "The Exploration Company",
@@ -3343,7 +3746,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 165,
+            "id": 185,
             "source": "arbeitnow",
             "title": "Contract Manager",
             "company": "The Exploration Company",
@@ -3354,7 +3757,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 166,
+            "id": 186,
             "source": "arbeitnow",
             "title": "Senior CNC Machinist",
             "company": "The Exploration Company",
@@ -3365,7 +3768,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 167,
+            "id": 187,
             "source": "arbeitnow",
             "title": "CAD Design Engineer",
             "company": "The Exploration Company",
@@ -3376,7 +3779,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 168,
+            "id": 188,
             "source": "arbeitnow",
             "title": "CAD Design Engineer -Thermal Control System",
             "company": "The Exploration Company",
@@ -3387,7 +3790,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 169,
+            "id": 189,
             "source": "arbeitnow",
             "title": "Senior System Engineer (ISOS Host)",
             "company": "The Exploration Company",
@@ -3398,18 +3801,7 @@
             "posted_at": "2026-12-19T03:40:15+00:00"
         },
         {
-            "id": 299,
-            "source": "arbeitnow",
-            "title": "Senior Full Stack Engineer",
-            "company": "The Exploration Company",
-            "location": "Bordeaux, France",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:15+00:00"
-        },
-        {
-            "id": 170,
+            "id": 190,
             "source": "arbeitnow",
             "title": "Enterprise Sales Director, New Business Germany (f/m/d)",
             "company": "adjoe",
@@ -3420,7 +3812,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 171,
+            "id": 191,
             "source": "arbeitnow",
             "title": "Damage Detection and Repair Expert (m/w/d)",
             "company": "Roadsurfer",
@@ -3431,7 +3823,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 172,
+            "id": 192,
             "source": "arbeitnow",
             "title": "K\u00f6ln-D\u00fcsseldorf: Mechanical Assistant (M/W/D)",
             "company": "Roadsurfer",
@@ -3442,7 +3834,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 173,
+            "id": 193,
             "source": "arbeitnow",
             "title": "Fahrzeugservice & Pflege in der Camperbranche (m/w/d)",
             "company": "Roadsurfer",
@@ -3453,7 +3845,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 174,
+            "id": 194,
             "source": "arbeitnow",
             "title": "K\u00f6ln-D\u00fcsseldorf - Kundenservice Im Tourismus (M/W/D)",
             "company": "Roadsurfer",
@@ -3464,7 +3856,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 175,
+            "id": 195,
             "source": "arbeitnow",
             "title": "K\u00f6ln-D\u00fcsseldorf - Customer Service / Front Desk (M/W/D)",
             "company": "Roadsurfer",
@@ -3475,7 +3867,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 176,
+            "id": 196,
             "source": "arbeitnow",
             "title": "Fahrzeugservice & Pflege in der Camperbranche (m/w/d)",
             "company": "Roadsurfer",
@@ -3486,7 +3878,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 177,
+            "id": 197,
             "source": "arbeitnow",
             "title": "Damage Detection and Repair Expert (m/w/d)",
             "company": "Roadsurfer",
@@ -3497,7 +3889,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 178,
+            "id": 198,
             "source": "arbeitnow",
             "title": "K\u00d6LN-BONN - Mechanical Assistant (m/w/d)",
             "company": "Roadsurfer",
@@ -3508,7 +3900,7 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 179,
+            "id": 199,
             "source": "arbeitnow",
             "title": "Aachen - Station Service Specialist (m/w/d)",
             "company": "Roadsurfer",
@@ -3519,95 +3911,18 @@
             "posted_at": "2026-12-19T03:40:14+00:00"
         },
         {
-            "id": 180,
-            "source": "arbeitnow",
-            "title": "Aachen - Kundenservice & Fahrzeugaufbereitung (m/w/d)",
-            "company": "Roadsurfer",
-            "location": "Aachen",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/aachen-kundenservice-fahrzeugaufbereitung-32878",
+            "id": 3,
+            "source": "remoteok",
+            "title": "Enterprise Account Executive - Netherlands",
+            "company": "ClickHouse",
+            "location": "Europe",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
             "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
+            "posted_at": "2026-12-19T03:40:07+00:00"
         },
         {
-            "id": 181,
-            "source": "arbeitnow",
-            "title": "Aachen - Station Allrounder (m/w/d)",
-            "company": "Roadsurfer",
-            "location": "Aachen",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/aachen-station-allrounder-81260",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 182,
-            "source": "arbeitnow",
-            "title": "HANNOVER - Camper Quality & Condition Inspector (m/w/d)",
-            "company": "Roadsurfer",
-            "location": "Hannover",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-camper-quality-condition-inspector-481336",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 183,
-            "source": "arbeitnow",
-            "title": "HANNOVER - Fleet Condition Inspector (Camper Vans) (m/f/d)",
-            "company": "Roadsurfer",
-            "location": "Hannover",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-fleet-condition-inspector-camper-vans-110693",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 184,
-            "source": "arbeitnow",
-            "title": "Damage Detection and Repair Expert in Hannover (m/f/d)",
-            "company": "Roadsurfer",
-            "location": "Hannover",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/damage-detection-and-repair-expert-in-hannover-67299",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 185,
-            "source": "arbeitnow",
-            "title": "HANNOVER - Damage Detection and Repair Expert (m/w/d)",
-            "company": "Roadsurfer",
-            "location": "Hannover",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-damage-detection-and-repair-expert-58759",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 186,
-            "source": "arbeitnow",
-            "title": "HAMBURG - Fahrzeugaufbereiter (m/w/d)",
-            "company": "Roadsurfer",
-            "location": "Hamburg",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hamburg-fahrzeugaufbereiter-321714",
-            "tags": [],
-            "posted_at": "2026-12-19T03:40:14+00:00"
-        },
-        {
-            "id": 187,
-            "source": "arbeitnow",
-            "title": "Senior Propulsion & Performance Engineer (m/f/d)",
-            "company": "TYTAN Technologies GmbH",
-            "location": "Munich, Bayern, Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-propulsion-performance-engineer-munich-488662",
-            "tags": [],
-            "posted_at": "2026-12-19T03:31:26+00:00"
-        },
-        {
-            "id": 388,
+            "id": 396,
             "source": "arbeitnow",
             "title": "Senior Kwantitatief Econoom Kapitaalmarkten",
             "company": "Autoriteit Financiele Markten",
@@ -3618,7 +3933,7 @@
             "posted_at": "2026-12-19T03:31:26+00:00"
         },
         {
-            "id": 389,
+            "id": 397,
             "source": "arbeitnow",
             "title": "Werkstudent Privacy & AVG",
             "company": "Autoriteit Financiele Markten",
@@ -3629,29 +3944,7 @@
             "posted_at": "2026-12-19T03:31:26+00:00"
         },
         {
-            "id": 188,
-            "source": "arbeitnow",
-            "title": "Senior Software Engineer - Developer Infrastructure (m/f/d)",
-            "company": "Quantum-Systems GmbH",
-            "location": "Gilching, Bayern, Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-software-engineer-developer-infrastructure-gilching-342071",
-            "tags": [],
-            "posted_at": "2026-12-19T03:31:24+00:00"
-        },
-        {
-            "id": 189,
-            "source": "arbeitnow",
-            "title": "Senior Flight Control Law Engineer (m/f/d)",
-            "company": "Quantum-Systems GmbH",
-            "location": "Gilching, Bayern, Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-flight-control-law-engineer-gilching-256085",
-            "tags": [],
-            "posted_at": "2026-12-19T03:31:24+00:00"
-        },
-        {
-            "id": 314,
+            "id": 317,
             "source": "arbeitnow",
             "title": "Business Analyst (Public Sector)",
             "company": "SwissPeak Partners GmbH",
@@ -3662,7 +3955,7 @@
             "posted_at": "2026-12-19T03:31:24+00:00"
         },
         {
-            "id": 315,
+            "id": 318,
             "source": "arbeitnow",
             "title": "Microsoft Cloud & Infrastructure Architect",
             "company": "SwissPeak Partners GmbH",
@@ -3673,62 +3966,20 @@
             "posted_at": "2026-12-19T03:31:24+00:00"
         },
         {
-            "id": 190,
-            "source": "arbeitnow",
-            "title": "Pflichtpraktikum als Grafikdesigner (gn)",
-            "company": "sofatutor GmbH",
-            "location": "Homeoffice",
+            "id": 4,
+            "source": "remoteok",
+            "title": "Senior Business Engineer - Ads",
+            "company": "Reddit",
+            "location": "US Only",
             "is_remote": true,
-            "url": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
-            "tags": [],
-            "posted_at": "2026-12-19T03:31:22+00:00"
+            "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+            "tags": [
+                "java"
+            ],
+            "posted_at": "2026-12-19T03:20:07+00:00"
         },
         {
-            "id": 191,
-            "source": "arbeitnow",
-            "title": "Test Engineer f\u00fcr automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
-            "company": "Technica Engineering GmbH",
-            "location": "Gaimersheim, Bayern, Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-            "tags": [],
-            "posted_at": "2026-12-19T03:31:20+00:00"
-        },
-        {
-            "id": 192,
-            "source": "arbeitnow",
-            "title": "Solution Architect (d/f/m)",
-            "company": "Vivenu",
-            "location": "Frankfurt/D\u00fcsseldorf",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/vivenu/solution-architect-frankfurt-dusseldorf-335609",
-            "tags": [],
-            "posted_at": "2026-12-19T03:06:56+00:00"
-        },
-        {
-            "id": 193,
-            "source": "arbeitnow",
-            "title": "Key Account Director",
-            "company": "freiheit.com technologies",
-            "location": "Hamburg",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/freiheitcom-technologies/key-account-director-hamburg-83485",
-            "tags": [],
-            "posted_at": "2026-12-19T03:06:53+00:00"
-        },
-        {
-            "id": 194,
-            "source": "arbeitnow",
-            "title": "Senior Business Development Manager",
-            "company": "CesiumAstro",
-            "location": "Munich, Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-business-development-manager-munich-germany-150435",
-            "tags": [],
-            "posted_at": "2026-12-19T03:06:52+00:00"
-        },
-        {
-            "id": 316,
+            "id": 319,
             "source": "arbeitnow",
             "title": "Reliability Engineer",
             "company": "Wingtra 2",
@@ -3739,7 +3990,7 @@
             "posted_at": "2026-12-19T03:06:50+00:00"
         },
         {
-            "id": 317,
+            "id": 320,
             "source": "arbeitnow",
             "title": "Key Account Manager - Metals, Minerals & Paper",
             "company": "Anybotics",
@@ -3750,15 +4001,37 @@
             "posted_at": "2026-12-19T03:06:49+00:00"
         },
         {
-            "id": 195,
-            "source": "arbeitnow",
-            "title": "Senior Level Designer",
-            "company": "Crytek",
-            "location": "Frankfurt",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/crytek/senior-level-designer-frankfurt-216103",
+            "id": 5,
+            "source": "remoteok",
+            "title": "Lifecycle Value Manager, Metca",
+            "company": "Everpure",
+            "location": "EMEA",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
             "tags": [],
-            "posted_at": "2026-12-19T03:06:48+00:00"
+            "posted_at": "2026-12-19T03:00:07+00:00"
+        },
+        {
+            "id": 6,
+            "source": "remoteok",
+            "title": "AMER: Senior Analyst Relations Manager",
+            "company": "Algolia",
+            "location": "US Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253",
+            "tags": [],
+            "posted_at": "2026-12-19T02:40:07+00:00"
+        },
+        {
+            "id": 7,
+            "source": "remoteok",
+            "title": "IT & Compliance Operations Lead",
+            "company": "Ethena",
+            "location": "US Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+            "tags": [],
+            "posted_at": "2026-12-19T02:20:08+00:00"
         },
         {
             "id": 484,
@@ -3772,57 +4045,18 @@
             "posted_at": "2026-12-19T01:17:40+00:00"
         },
         {
-            "id": 196,
-            "source": "arbeitnow",
-            "title": "Solution Engineer - Vehicle OS",
-            "company": "Applied",
-            "location": "Stuttgart",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
-            "tags": [
-                "android"
-            ],
-            "posted_at": "2026-12-19T00:40:22+00:00"
-        },
-        {
-            "id": 197,
-            "source": "arbeitnow",
-            "title": "Senior ML Engineer - Agents (m/f/d)",
-            "company": "Voize",
-            "location": "Berlin",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
-            "tags": [
-                "android"
-            ],
-            "posted_at": "2026-12-19T00:40:21+00:00"
-        },
-        {
-            "id": 198,
-            "source": "arbeitnow",
-            "title": "Freelance Senior Backend Engineer - Kotlin (m/f/d)",
-            "company": "Voize",
-            "location": "Berlin",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/voize/freelance-senior-backend-engineer-kotlin-berlin-290564",
-            "tags": [
-                "android"
-            ],
-            "posted_at": "2026-12-19T00:40:21+00:00"
-        },
-        {
-            "id": 199,
-            "source": "arbeitnow",
-            "title": "Partner Enablement Manager (Remote EMEA)",
-            "company": "N8N",
-            "location": "Germany",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
+            "id": 8,
+            "source": "remoteok",
+            "title": "Senior Accounting Manager",
+            "company": "Lemnis",
+            "location": "US Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
             "tags": [],
-            "posted_at": "2026-12-19T00:40:21+00:00"
+            "posted_at": "2026-12-19T01:00:07+00:00"
         },
         {
-            "id": 318,
+            "id": 321,
             "source": "arbeitnow",
             "title": "Account Executive, Enterprise, Swiss Romande",
             "company": "Mistral.ai",
@@ -3833,7 +4067,7 @@
             "posted_at": "2026-12-19T00:40:16+00:00"
         },
         {
-            "id": 390,
+            "id": 398,
             "source": "arbeitnow",
             "title": "Senior Field Marketing Manager, Benelux (m/f/x)",
             "company": "Eye Security",
@@ -3844,7 +4078,7 @@
             "posted_at": "2026-12-19T00:40:16+00:00"
         },
         {
-            "id": 391,
+            "id": 399,
             "source": "arbeitnow",
             "title": "(Senior) Underwriter (m/f/x) Cyber Insurance",
             "company": "Eye Security",
@@ -3855,18 +4089,7 @@
             "posted_at": "2026-12-19T00:40:16+00:00"
         },
         {
-            "id": 392,
-            "source": "arbeitnow",
-            "title": "Staff Cybersecurity Specialist (Incident Response) - remote from Netherlands or Germany (m/f/x)",
-            "company": "Eye Security",
-            "location": "Netherlands",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/staff-cybersecurity-specialist-incident-response-remote-from-netherlands-or-germany-amsterdam-260065",
-            "tags": [],
-            "posted_at": "2026-12-19T00:40:16+00:00"
-        },
-        {
-            "id": 319,
+            "id": 322,
             "source": "arbeitnow",
             "title": "Lead Supply Chain",
             "company": "Flink",
@@ -3877,95 +4100,40 @@
             "posted_at": "2026-12-19T00:40:13+00:00"
         },
         {
-            "id": 393,
-            "source": "arbeitnow",
-            "title": "HR Innovatie en Data specialist",
-            "company": "Dura Vermeer",
-            "location": "Rotterdam, Zuid-Holland, Nederland",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/hr-innovatie-en-data-specialist-rotterdam-479368",
+            "id": 9,
+            "source": "remoteok",
+            "title": "Project Coordinator",
+            "company": "VergeSense",
+            "location": "US Only",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
             "tags": [],
-            "posted_at": "2026-12-19T00:31:34+00:00"
+            "posted_at": "2026-12-19T00:40:07+00:00"
         },
         {
-            "id": 394,
-            "source": "arbeitnow",
-            "title": "Analytics Engineer",
-            "company": "BridgeFund",
-            "location": "Amsterdam, Noord-Holland, Nederland",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/analytics-engineer-amsterdam-243526",
+            "id": 10,
+            "source": "remoteok",
+            "title": "Director of M&A Accounting and Integration",
+            "company": "Karman Space & Defense",
+            "location": "Seattle",
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
             "tags": [],
-            "posted_at": "2026-12-19T00:31:33+00:00"
+            "posted_at": "2026-12-19T00:00:37+00:00"
         },
         {
-            "id": 395,
-            "source": "arbeitnow",
-            "title": "Chief of Staff to the CCO (d/f/m)",
-            "company": "Cyclomedia Technology",
-            "location": "Zaltbommel, Gelderland, Netherlands",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/chief-of-staff-to-the-cco-zaltbommel-43796",
+            "id": 11,
+            "source": "remoteok",
+            "title": "Advanced Support Lead",
+            "company": "Cloudbeds",
+            "location": null,
+            "is_remote": true,
+            "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
             "tags": [],
-            "posted_at": "2026-12-19T00:31:33+00:00"
+            "posted_at": "2026-12-19T00:00:23+00:00"
         },
         {
-            "id": 396,
-            "source": "arbeitnow",
-            "title": "Senior Product Designer (Remote in Europe)",
-            "company": "Finom",
-            "location": "Amsterdam",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
-            "tags": [
-                "android"
-            ],
-            "posted_at": "2026-12-19T00:08:10+00:00"
-        },
-        {
-            "id": 397,
-            "source": "arbeitnow",
-            "title": "C005823 Principal Technician (ICT Systems) (CTS) - THU 14 Jan",
-            "company": "Emw",
-            "location": "The Hague, Netherlands",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005823-principal-technician-ict-systems-cts-thu-14-jan-the-hague-169781",
-            "tags": [
-                "dotnet",
-                "java"
-            ],
-            "posted_at": "2026-12-18T22:20:13+00:00"
-        },
-        {
-            "id": 398,
-            "source": "arbeitnow",
-            "title": "C005819 Principal Technician (ICT Systems) (NS) - TUE 12 Jan",
-            "company": "Emw",
-            "location": "The Hague, Netherlands",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005819-principal-technician-ict-systems-ns-tue-12-jan-the-hague-221031",
-            "tags": [
-                "dotnet",
-                "java"
-            ],
-            "posted_at": "2026-12-18T22:20:13+00:00"
-        },
-        {
-            "id": 399,
-            "source": "arbeitnow",
-            "title": "C005817 Principal Technician (ICT Systems) (NS) - THU 14 Jan",
-            "company": "Emw",
-            "location": "The Hague, Netherlands",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005817-principal-technician-ict-systems-ns-thu-14-jan-the-hague-477636",
-            "tags": [
-                "dotnet",
-                "java"
-            ],
-            "posted_at": "2026-12-18T22:20:13+00:00"
-        },
-        {
-            "id": 320,
+            "id": 323,
             "source": "arbeitnow",
             "title": "SAP Techno-Functional Consultant \u2013 FI & MM",
             "company": "BLP Digital AG",
@@ -3976,7 +4144,7 @@
             "posted_at": "2026-12-18T21:40:17+00:00"
         },
         {
-            "id": 321,
+            "id": 324,
             "source": "arbeitnow",
             "title": "Senior SAP Functional Consultant \u2013 FI & MM",
             "company": "BLP Digital AG",
@@ -3987,7 +4155,7 @@
             "posted_at": "2026-12-18T21:40:17+00:00"
         },
         {
-            "id": 322,
+            "id": 325,
             "source": "arbeitnow",
             "title": "Senior SAP Business Consultant Logistics & AI",
             "company": "Aveniq AG",
@@ -3998,7 +4166,7 @@
             "posted_at": "2026-12-18T21:31:36+00:00"
         },
         {
-            "id": 323,
+            "id": 326,
             "source": "arbeitnow",
             "title": "SAP Business AI Platform, Integration & Development Consultant",
             "company": "Aveniq AG",
@@ -4009,7 +4177,7 @@
             "posted_at": "2026-12-18T21:31:36+00:00"
         },
         {
-            "id": 324,
+            "id": 327,
             "source": "arbeitnow",
             "title": "System Engineer Workplace",
             "company": "Aveniq AG",
@@ -4020,7 +4188,7 @@
             "posted_at": "2026-12-18T21:31:36+00:00"
         },
         {
-            "id": 325,
+            "id": 328,
             "source": "arbeitnow",
             "title": "Ing\u00e9nieur\u00b7e Automation",
             "company": "cross-ING AG",
@@ -4033,7 +4201,7 @@
             "posted_at": "2026-12-18T21:31:34+00:00"
         },
         {
-            "id": 326,
+            "id": 329,
             "source": "arbeitnow",
             "title": "Leiter:in Competence Center AI (80\u2013100 %)",
             "company": "cross-ING AG",
@@ -4044,7 +4212,7 @@
             "posted_at": "2026-12-18T21:31:34+00:00"
         },
         {
-            "id": 327,
+            "id": 330,
             "source": "arbeitnow",
             "title": "Validierungsingenieur:in",
             "company": "cross-ING AG",
@@ -4055,7 +4223,7 @@
             "posted_at": "2026-12-18T21:31:34+00:00"
         },
         {
-            "id": 328,
+            "id": 331,
             "source": "arbeitnow",
             "title": "Product Manager",
             "company": "SkyCell AG",
@@ -4077,7 +4245,7 @@
             "posted_at": "2026-12-18T20:00:08+00:00"
         },
         {
-            "id": 329,
+            "id": 332,
             "source": "arbeitnow",
             "title": "Sales-to-Activation & Process Automation Manager (m/w/d)",
             "company": "Selise Group AG",
@@ -4088,7 +4256,7 @@
             "posted_at": "2026-12-18T19:01:05+00:00"
         },
         {
-            "id": 330,
+            "id": 333,
             "source": "arbeitnow",
             "title": "Regional Sales Director",
             "company": "Illumio",
@@ -4099,7 +4267,7 @@
             "posted_at": "2026-12-18T18:40:15+00:00"
         },
         {
-            "id": 331,
+            "id": 334,
             "source": "arbeitnow",
             "title": "System Engineer (f/m/d)",
             "company": "Secheron S Dot A",
@@ -4121,18 +4289,7 @@
             "posted_at": "2026-12-18T18:20:08+00:00"
         },
         {
-            "id": 339,
-            "source": "arbeitnow",
-            "title": "Head of Industrial Product Security (a)",
-            "company": "cyberunity AG",
-            "location": "Z\u00fcrich",
-            "is_remote": true,
-            "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-            "tags": [],
-            "posted_at": "2026-12-18T18:17:29+00:00"
-        },
-        {
-            "id": 2694,
+            "id": 2693,
             "source": "ashby",
             "title": "Billing Support Specialist - CX",
             "company": "Notion",
@@ -4143,7 +4300,7 @@
             "posted_at": "2026-12-18T18:10:36+00:00"
         },
         {
-            "id": 345,
+            "id": 348,
             "source": "arbeitnow",
             "title": "Senior Projektleiter (m/w/d) - ICS & Operational Risk (Ref.Nr.: 48608)",
             "company": "Wavestone Germany AG",
@@ -4152,17 +4309,6 @@
             "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-projektleiter-ics-operational-risk-refnr-48608-zurich-478570",
             "tags": [],
             "posted_at": "2026-12-18T17:47:24+00:00"
-        },
-        {
-            "id": 347,
-            "source": "arbeitnow",
-            "title": "Business Information Security Officer (a)",
-            "company": "cyberunity AG",
-            "location": "Z\u00fcrich",
-            "is_remote": true,
-            "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
-            "tags": [],
-            "posted_at": "2026-12-18T17:17:25+00:00"
         },
         {
             "id": 1793,
@@ -4178,7 +4324,7 @@
             "posted_at": "2026-12-18T17:04:02+00:00"
         },
         {
-            "id": 332,
+            "id": 335,
             "source": "arbeitnow",
             "title": "Milchtechnolog:in / Lebensmitteltechnolog:in - Gelatoproduktion 60%",
             "company": "Gelateria di Berna",
@@ -4244,7 +4390,7 @@
             "posted_at": "2026-12-18T16:43:07+00:00"
         },
         {
-            "id": 333,
+            "id": 336,
             "source": "arbeitnow",
             "title": "Senior AI Engineer / GenAI Engineer (m/w/d) - RAG & Azure (Ref.Nr.: 48631)",
             "company": "Wavestone Germany AG",
@@ -4255,7 +4401,7 @@
             "posted_at": "2026-12-18T16:31:12+00:00"
         },
         {
-            "id": 334,
+            "id": 337,
             "source": "arbeitnow",
             "title": "Robotics & Calibration Engineer",
             "company": "CDDS AG",
@@ -4299,7 +4445,7 @@
             "posted_at": "2026-12-18T15:34:05+00:00"
         },
         {
-            "id": 335,
+            "id": 338,
             "source": "arbeitnow",
             "title": "Senior Consultant Operational Risk (m/w/d) - OpRisk-Methodik, Solvency II & FINMA (Ref.Nr.: 48626)",
             "company": "Wavestone Germany AG",
@@ -4310,7 +4456,7 @@
             "posted_at": "2026-12-18T15:31:05+00:00"
         },
         {
-            "id": 1,
+            "id": 12,
             "source": "remoteok",
             "title": "Enterprise Account Executive",
             "company": "Zoom",
@@ -4376,7 +4522,7 @@
             "posted_at": "2026-12-18T14:40:10+00:00"
         },
         {
-            "id": 336,
+            "id": 339,
             "source": "arbeitnow",
             "title": "Praktikum Projektleitung Marketing/Kommunikation",
             "company": "PULSCOM !",
@@ -4387,7 +4533,7 @@
             "posted_at": "2026-12-18T14:31:12+00:00"
         },
         {
-            "id": 337,
+            "id": 340,
             "source": "arbeitnow",
             "title": "Senior Fullstack Engineer \u2013 Java, Angular & GenAI",
             "company": "PROSTAFF Schweiz GmbH",
@@ -4400,7 +4546,7 @@
             "posted_at": "2026-12-18T14:31:11+00:00"
         },
         {
-            "id": 338,
+            "id": 341,
             "source": "arbeitnow",
             "title": "Senior AI Engineer \u2013 Python, RAG, Azure & LLMOps",
             "company": "PROSTAFF Schweiz GmbH",
@@ -4411,7 +4557,7 @@
             "posted_at": "2026-12-18T14:31:10+00:00"
         },
         {
-            "id": 2,
+            "id": 13,
             "source": "remoteok",
             "title": "Sr. Corporate Account Executive (Remote, NZD)",
             "company": "CrowdStrike",
@@ -4422,7 +4568,7 @@
             "posted_at": "2026-12-18T14:20:08+00:00"
         },
         {
-            "id": 340,
+            "id": 343,
             "source": "arbeitnow",
             "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI (Ref.Nr.: 48619)",
             "company": "Wavestone Germany AG",
@@ -4435,7 +4581,7 @@
             "posted_at": "2026-12-18T14:01:27+00:00"
         },
         {
-            "id": 341,
+            "id": 344,
             "source": "arbeitnow",
             "title": "Senior Expert DLP Security Spezialist (m/w/d) - Incident Management (40-50%) (Ref.Nr.: 48610)",
             "company": "Wavestone Germany AG",
@@ -4446,7 +4592,7 @@
             "posted_at": "2026-12-18T14:01:27+00:00"
         },
         {
-            "id": 3,
+            "id": 14,
             "source": "remoteok",
             "title": "Full Stack Engineer III - Infrastructure team (Remote)",
             "company": "CrowdStrike",
@@ -4479,7 +4625,7 @@
             "posted_at": "2026-12-18T13:46:46+00:00"
         },
         {
-            "id": 4,
+            "id": 15,
             "source": "remoteok",
             "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
             "company": "Motorola Solutions",
@@ -4525,7 +4671,7 @@
             "posted_at": "2026-12-18T13:32:59+00:00"
         },
         {
-            "id": 342,
+            "id": 345,
             "source": "arbeitnow",
             "title": "Senior Java/JEE Entwickler:in",
             "company": "Coopers Group AG",
@@ -4538,7 +4684,7 @@
             "posted_at": "2026-12-18T13:30:59+00:00"
         },
         {
-            "id": 343,
+            "id": 346,
             "source": "arbeitnow",
             "title": "Leitung Digital Business 80-100%",
             "company": "two.jobs",
@@ -4549,7 +4695,7 @@
             "posted_at": "2026-12-18T13:30:59+00:00"
         },
         {
-            "id": 344,
+            "id": 347,
             "source": "arbeitnow",
             "title": "Senior Business Analyst (m/w/d) - SAP BW / Data Analytics (Ref.Nr.: 48609)",
             "company": "Wavestone Germany AG",
@@ -4560,7 +4706,7 @@
             "posted_at": "2026-12-18T13:30:58+00:00"
         },
         {
-            "id": 5,
+            "id": 16,
             "source": "remoteok",
             "title": "Strategist, Customer Advocacy Programs",
             "company": "Zoom",
@@ -4604,7 +4750,7 @@
             "posted_at": "2026-12-18T13:01:04+00:00"
         },
         {
-            "id": 346,
+            "id": 349,
             "source": "arbeitnow",
             "title": "Ing\u00e9nieur Assurance Qualit\u00e9 Fournisseurs \u2013 Horlogerie (H/F)",
             "company": "Enova Consulting",
@@ -4615,18 +4761,7 @@
             "posted_at": "2026-12-18T13:01:02+00:00"
         },
         {
-            "id": 348,
-            "source": "arbeitnow",
-            "title": "26031 Senior Process Engineer (A)",
-            "company": "Gut Personal Consulting GmbH",
-            "location": "Wetzikon",
-            "is_remote": false,
-            "url": "https://www.arbeitnow.ch/jobs/companies/gut-personal-consulting-gmbh/26031-senior-process-engineer-a-wetzikon-102607",
-            "tags": [],
-            "posted_at": "2026-12-18T13:01:01+00:00"
-        },
-        {
-            "id": 6,
+            "id": 17,
             "source": "remoteok",
             "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
             "company": "BrowserStack",
@@ -4635,17 +4770,6 @@
             "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
             "tags": [],
             "posted_at": "2026-12-18T13:00:08+00:00"
-        },
-        {
-            "id": 349,
-            "source": "arbeitnow",
-            "title": "Senior Account Executive, Commercial Accounts",
-            "company": "veeamsoftware",
-            "location": "Remote",
-            "is_remote": true,
-            "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
-            "tags": [],
-            "posted_at": "2026-12-18T12:55:18+00:00"
         },
         {
             "id": 1312,
@@ -4661,7 +4785,7 @@
             "posted_at": "2026-12-18T12:50:50+00:00"
         },
         {
-            "id": 7,
+            "id": 18,
             "source": "remoteok",
             "title": "Developer Relations Manager - WDK",
             "company": "Tether Operations Limited",
@@ -4709,7 +4833,7 @@
             "posted_at": "2026-12-18T12:20:34+00:00"
         },
         {
-            "id": 8,
+            "id": 19,
             "source": "remoteok",
             "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
             "company": "CDW",
@@ -4742,7 +4866,7 @@
             "posted_at": "2026-12-18T11:23:33+00:00"
         },
         {
-            "id": 9,
+            "id": 20,
             "source": "remoteok",
             "title": "Team Coach (Project Management)",
             "company": "sa.global",
@@ -4753,7 +4877,7 @@
             "posted_at": "2026-12-18T11:00:07+00:00"
         },
         {
-            "id": 10,
+            "id": 21,
             "source": "remoteok",
             "title": "ReQlogic Program Coordinator",
             "company": "sa.global",
@@ -4775,7 +4899,7 @@
             "posted_at": "2026-12-18T10:36:16+00:00"
         },
         {
-            "id": 11,
+            "id": 22,
             "source": "remoteok",
             "title": "Enterprise Account Executive",
             "company": "Red Hat",
@@ -4808,7 +4932,7 @@
             "posted_at": "2026-12-18T09:11:21+00:00"
         },
         {
-            "id": 12,
+            "id": 23,
             "source": "remoteok",
             "title": "Associate Sales Specialist - MLF Growth Team",
             "company": "Thomson Reuters",
@@ -4819,7 +4943,7 @@
             "posted_at": "2026-12-18T09:00:08+00:00"
         },
         {
-            "id": 13,
+            "id": 24,
             "source": "remoteok",
             "title": "Strategic Client Manager, GLLF",
             "company": "Thomson Reuters",
@@ -4830,7 +4954,7 @@
             "posted_at": "2026-12-18T08:40:07+00:00"
         },
         {
-            "id": 14,
+            "id": 25,
             "source": "remoteok",
             "title": "Senior Engineering Manager",
             "company": "Nectar",
@@ -4841,7 +4965,7 @@
             "posted_at": "2026-12-18T08:00:16+00:00"
         },
         {
-            "id": 15,
+            "id": 26,
             "source": "remoteok",
             "title": "Director of AI Operations",
             "company": "AppGate Cybersecurity, Inc.",
@@ -4852,7 +4976,7 @@
             "posted_at": "2026-12-18T07:40:06+00:00"
         },
         {
-            "id": 16,
+            "id": 27,
             "source": "remoteok",
             "title": "Project Manager - Business Strategy (CONTRACT)",
             "company": "Intermedia",
@@ -4874,7 +4998,7 @@
             "posted_at": "2026-12-18T06:20:53+00:00"
         },
         {
-            "id": 17,
+            "id": 28,
             "source": "remoteok",
             "title": "Licensing Coordinator (Contractor)",
             "company": "Duolingo",
@@ -4885,7 +5009,7 @@
             "posted_at": "2026-12-18T06:20:07+00:00"
         },
         {
-            "id": 18,
+            "id": 29,
             "source": "remoteok",
             "title": "Senior Manager, AI-Enabled Operations",
             "company": "Tilt",
@@ -4907,7 +5031,7 @@
             "posted_at": "2026-12-18T04:57:33+00:00"
         },
         {
-            "id": 19,
+            "id": 30,
             "source": "remoteok",
             "title": "Solutions Architect - United Kingdom",
             "company": "ClickHouse",
@@ -4918,7 +5042,7 @@
             "posted_at": "2026-12-18T04:40:06+00:00"
         },
         {
-            "id": 20,
+            "id": 31,
             "source": "remoteok",
             "title": "Commercial Solutions Architect - United Kingdom",
             "company": "ClickHouse",
@@ -4929,7 +5053,7 @@
             "posted_at": "2026-12-18T04:20:06+00:00"
         },
         {
-            "id": 21,
+            "id": 32,
             "source": "remoteok",
             "title": "Solutions Architect - Sweden",
             "company": "ClickHouse",
@@ -4951,7 +5075,7 @@
             "posted_at": "2026-12-18T03:25:04+00:00"
         },
         {
-            "id": 22,
+            "id": 33,
             "source": "remoteok",
             "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
             "company": "GitLab",
@@ -4962,7 +5086,7 @@
             "posted_at": "2026-12-18T03:20:06+00:00"
         },
         {
-            "id": 23,
+            "id": 34,
             "source": "remoteok",
             "title": "Engineering Manager, Architecture Engineering",
             "company": "GitLab",
@@ -4973,7 +5097,7 @@
             "posted_at": "2026-12-18T03:00:07+00:00"
         },
         {
-            "id": 24,
+            "id": 35,
             "source": "remoteok",
             "title": "Director, Data Science",
             "company": "Calm.com",
@@ -4984,7 +5108,7 @@
             "posted_at": "2026-12-18T02:40:18+00:00"
         },
         {
-            "id": 25,
+            "id": 36,
             "source": "remoteok",
             "title": "Creator & Social Marketing Manager",
             "company": "Duolingo",
@@ -4995,7 +5119,7 @@
             "posted_at": "2026-12-18T02:00:08+00:00"
         },
         {
-            "id": 26,
+            "id": 37,
             "source": "remoteok",
             "title": "Senior Manager of NBX Decisioning Strategy",
             "company": "Bounteous",
@@ -5006,7 +5130,7 @@
             "posted_at": "2026-12-18T01:40:07+00:00"
         },
         {
-            "id": 27,
+            "id": 38,
             "source": "remoteok",
             "title": "IT Procurement Specialist",
             "company": "Xsolla",
@@ -5017,7 +5141,7 @@
             "posted_at": "2026-12-18T01:00:16+00:00"
         },
         {
-            "id": 28,
+            "id": 39,
             "source": "remoteok",
             "title": "Account Executive, Ad Sales",
             "company": "Z1 Tech",
@@ -5028,7 +5152,7 @@
             "posted_at": "2026-12-18T00:40:07+00:00"
         },
         {
-            "id": 2629,
+            "id": 2628,
             "source": "ashby",
             "title": "Customer Security Assurance Analyst",
             "company": "Notion",
@@ -5039,7 +5163,7 @@
             "posted_at": "2026-12-18T00:27:43+00:00"
         },
         {
-            "id": 29,
+            "id": 40,
             "source": "remoteok",
             "title": "Controller",
             "company": "Kaizen",
@@ -5050,7 +5174,7 @@
             "posted_at": "2026-12-18T00:00:58+00:00"
         },
         {
-            "id": 30,
+            "id": 41,
             "source": "remoteok",
             "title": "Firearms and Ammunition Specialist",
             "company": "Prointegrate",
@@ -5061,7 +5185,7 @@
             "posted_at": "2026-12-18T00:00:46+00:00"
         },
         {
-            "id": 31,
+            "id": 42,
             "source": "remoteok",
             "title": "Senior Software Engineer AI Enablement",
             "company": "NinjaOne",
@@ -5072,7 +5196,7 @@
             "posted_at": "2026-12-18T00:00:40+00:00"
         },
         {
-            "id": 32,
+            "id": 43,
             "source": "remoteok",
             "title": "Bilingual Contact Center Specialist",
             "company": "Protective Life",
@@ -5083,7 +5207,7 @@
             "posted_at": "2026-12-18T00:00:08+00:00"
         },
         {
-            "id": 2690,
+            "id": 2689,
             "source": "ashby",
             "title": "Applied AI Architect, Enterprise",
             "company": "Notion",
@@ -5160,7 +5284,7 @@
             "posted_at": "2026-12-17T17:47:48+00:00"
         },
         {
-            "id": 33,
+            "id": 44,
             "source": "remoteok",
             "title": "Head of Marketing & Communications",
             "company": "garden3d",
@@ -5296,7 +5420,7 @@
             "posted_at": "2026-12-17T14:02:13+00:00"
         },
         {
-            "id": 34,
+            "id": 45,
             "source": "remoteok",
             "title": "Senior Product Manager - AI Services",
             "company": "CDW",
@@ -5384,7 +5508,7 @@
             "posted_at": "2026-12-17T12:59:36+00:00"
         },
         {
-            "id": 35,
+            "id": 46,
             "source": "remoteok",
             "title": "Applied Protocol Cryptographer (100% remote)",
             "company": "Tether Operations Limited",
@@ -5395,7 +5519,7 @@
             "posted_at": "2026-12-17T12:40:40+00:00"
         },
         {
-            "id": 36,
+            "id": 47,
             "source": "remoteok",
             "title": "OpenShift Sales Specialist",
             "company": "Red Hat",
@@ -5406,7 +5530,7 @@
             "posted_at": "2026-12-17T12:20:08+00:00"
         },
         {
-            "id": 37,
+            "id": 48,
             "source": "remoteok",
             "title": "Strategic Accounts Manager 3",
             "company": "Red Hat",
@@ -5452,7 +5576,7 @@
             "posted_at": "2026-12-17T11:25:17+00:00"
         },
         {
-            "id": 38,
+            "id": 49,
             "source": "remoteok",
             "title": "AI Business Architect -Global Performance Solutions",
             "company": "Guidewire",
@@ -5474,7 +5598,7 @@
             "posted_at": "2026-12-17T11:16:15+00:00"
         },
         {
-            "id": 39,
+            "id": 50,
             "source": "remoteok",
             "title": "Senior Teamcenter Application Support Engineer",
             "company": "Unisys",
@@ -5507,7 +5631,7 @@
             "posted_at": "2026-12-17T10:30:35+00:00"
         },
         {
-            "id": 40,
+            "id": 51,
             "source": "remoteok",
             "title": "Senior Use-Case Lead",
             "company": "aduna",
@@ -5518,7 +5642,7 @@
             "posted_at": "2026-12-17T10:20:06+00:00"
         },
         {
-            "id": 41,
+            "id": 52,
             "source": "remoteok",
             "title": "Applications Support Analyst",
             "company": "Thomson Reuters",
@@ -5531,7 +5655,7 @@
             "posted_at": "2026-12-17T10:00:07+00:00"
         },
         {
-            "id": 42,
+            "id": 53,
             "source": "remoteok",
             "title": "Specialist Solutions II",
             "company": "Motorola Solutions",
@@ -5542,7 +5666,7 @@
             "posted_at": "2026-12-17T09:40:07+00:00"
         },
         {
-            "id": 43,
+            "id": 54,
             "source": "remoteok",
             "title": "Staff Software Engineer, Full Stack",
             "company": "NVIDIA",
@@ -5597,7 +5721,7 @@
             "posted_at": "2026-12-17T07:16:02+00:00"
         },
         {
-            "id": 44,
+            "id": 55,
             "source": "remoteok",
             "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
             "company": "Syneos Health",
@@ -5619,7 +5743,7 @@
             "posted_at": "2026-12-17T06:46:30+00:00"
         },
         {
-            "id": 45,
+            "id": 56,
             "source": "remoteok",
             "title": "SDE II Frontend (Contract)",
             "company": "Netomi",
@@ -5630,7 +5754,7 @@
             "posted_at": "2026-12-17T06:40:06+00:00"
         },
         {
-            "id": 46,
+            "id": 57,
             "source": "remoteok",
             "title": "Service Operations Lead",
             "company": "Valsoft Corporation",
@@ -5641,7 +5765,7 @@
             "posted_at": "2026-12-17T05:40:07+00:00"
         },
         {
-            "id": 47,
+            "id": 58,
             "source": "remoteok",
             "title": "Senior Software Engineer (UI/UX)",
             "company": "FinStrat Management",
@@ -5663,7 +5787,7 @@
             "posted_at": "2026-12-17T05:16:21+00:00"
         },
         {
-            "id": 48,
+            "id": 59,
             "source": "remoteok",
             "title": "Senior Frontend Engineer (React",
             "company": "FinStrat Management",
@@ -5696,7 +5820,7 @@
             "posted_at": "2026-12-17T03:59:02+00:00"
         },
         {
-            "id": 49,
+            "id": 60,
             "source": "remoteok",
             "title": "Senior Deal Desk Manager",
             "company": "ClickHouse",
@@ -5707,7 +5831,7 @@
             "posted_at": "2026-12-17T02:40:07+00:00"
         },
         {
-            "id": 2693,
+            "id": 2692,
             "source": "ashby",
             "title": "Video Lead",
             "company": "Notion",
@@ -5718,7 +5842,7 @@
             "posted_at": "2026-12-17T01:43:25+00:00"
         },
         {
-            "id": 50,
+            "id": 61,
             "source": "remoteok",
             "title": "Strategic Account Executive, France",
             "company": "GitLab",
@@ -5740,7 +5864,7 @@
             "posted_at": "2026-12-17T01:18:18+00:00"
         },
         {
-            "id": 51,
+            "id": 62,
             "source": "remoteok",
             "title": "Strategic Account Executive (Hunter)",
             "company": "Salsify",
@@ -5762,7 +5886,7 @@
             "posted_at": "2026-12-17T00:32:23+00:00"
         },
         {
-            "id": 52,
+            "id": 63,
             "source": "remoteok",
             "title": "Agentic Growth & Conversion Specialist (Remote)",
             "company": "Decile Group",
@@ -5773,7 +5897,7 @@
             "posted_at": "2026-12-17T00:20:33+00:00"
         },
         {
-            "id": 53,
+            "id": 64,
             "source": "remoteok",
             "title": "Territory Account Executive - Indianapolis, Ohio Valley",
             "company": "Saviynt",
@@ -5795,7 +5919,7 @@
             "posted_at": "2026-12-16T23:21:30+00:00"
         },
         {
-            "id": 2677,
+            "id": 2676,
             "source": "ashby",
             "title": "Internal Communications Lead, EPD",
             "company": "Notion",
@@ -5943,7 +6067,7 @@
             "posted_at": "2026-12-16T16:17:31+00:00"
         },
         {
-            "id": 54,
+            "id": 65,
             "source": "remoteok",
             "title": "Principal Technical Support Engineer",
             "company": "Red Hat",
@@ -5967,7 +6091,7 @@
             "posted_at": "2026-12-16T14:24:29+00:00"
         },
         {
-            "id": 55,
+            "id": 66,
             "source": "remoteok",
             "title": "Senior Business Development Manager - DSX",
             "company": "NVIDIA",
@@ -6022,7 +6146,7 @@
             "posted_at": "2026-12-16T13:13:51+00:00"
         },
         {
-            "id": 56,
+            "id": 67,
             "source": "remoteok",
             "title": "Sales Executive",
             "company": "Thomson Reuters",
@@ -6066,7 +6190,7 @@
             "posted_at": "2026-12-16T12:01:42+00:00"
         },
         {
-            "id": 57,
+            "id": 68,
             "source": "remoteok",
             "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
             "company": "NVIDIA",
@@ -6099,7 +6223,7 @@
             "posted_at": "2026-12-16T11:27:27+00:00"
         },
         {
-            "id": 58,
+            "id": 69,
             "source": "remoteok",
             "title": "Enterprise Account Executive - Israel",
             "company": "ClickHouse",
@@ -6143,7 +6267,7 @@
             "posted_at": "2026-12-16T09:40:00+00:00"
         },
         {
-            "id": 59,
+            "id": 70,
             "source": "remoteok",
             "title": "Sales Manager, Growth - Corporates SMB",
             "company": "Thomson Reuters",
@@ -6154,7 +6278,7 @@
             "posted_at": "2026-12-16T09:20:07+00:00"
         },
         {
-            "id": 60,
+            "id": 71,
             "source": "remoteok",
             "title": "Corporate Account Executive (Remote, NZD)",
             "company": "CrowdStrike",
@@ -6165,7 +6289,7 @@
             "posted_at": "2026-12-16T09:00:08+00:00"
         },
         {
-            "id": 61,
+            "id": 72,
             "source": "remoteok",
             "title": "Data Ctr Operations Support",
             "company": "Unisys",
@@ -6176,7 +6300,7 @@
             "posted_at": "2026-12-16T08:40:07+00:00"
         },
         {
-            "id": 62,
+            "id": 73,
             "source": "remoteok",
             "title": "Customer Success Manager (E-Invoicing)",
             "company": "Thomson Reuters",
@@ -6198,7 +6322,7 @@
             "posted_at": "2026-12-16T06:53:19+00:00"
         },
         {
-            "id": 63,
+            "id": 74,
             "source": "remoteok",
             "title": "Commercial Account Executive (Korea)",
             "company": "ClickHouse",
@@ -6220,7 +6344,7 @@
             "posted_at": "2026-12-16T06:05:26+00:00"
         },
         {
-            "id": 64,
+            "id": 75,
             "source": "remoteok",
             "title": "Creative Strategy Manager",
             "company": "PerformYard",
@@ -6242,7 +6366,7 @@
             "posted_at": "2026-12-16T05:59:24+00:00"
         },
         {
-            "id": 65,
+            "id": 76,
             "source": "remoteok",
             "title": "HealthShare Engineer (Remote Opportunity)",
             "company": "VetsEZ",
@@ -6253,7 +6377,7 @@
             "posted_at": "2026-12-16T05:40:06+00:00"
         },
         {
-            "id": 66,
+            "id": 77,
             "source": "remoteok",
             "title": "Sr. Director, Sales - Retail Analytics",
             "company": "NielsenIQ",
@@ -6275,7 +6399,7 @@
             "posted_at": "2026-12-16T04:22:08+00:00"
         },
         {
-            "id": 67,
+            "id": 78,
             "source": "remoteok",
             "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
             "company": "EVERSANA",
@@ -6286,7 +6410,7 @@
             "posted_at": "2026-12-16T04:00:07+00:00"
         },
         {
-            "id": 68,
+            "id": 79,
             "source": "remoteok",
             "title": "Senior Sales Engineer - Atlanta, GA",
             "company": "Saviynt",
@@ -6297,7 +6421,7 @@
             "posted_at": "2026-12-16T03:40:06+00:00"
         },
         {
-            "id": 69,
+            "id": 80,
             "source": "remoteok",
             "title": "Product Marketing Manager (B2B)",
             "company": "Salsify",
@@ -6343,7 +6467,7 @@
             "posted_at": "2026-12-16T02:50:47+00:00"
         },
         {
-            "id": 70,
+            "id": 81,
             "source": "remoteok",
             "title": "Account Executive,  Executive (San Diego)",
             "company": "Everpure",
@@ -6354,7 +6478,7 @@
             "posted_at": "2026-12-16T01:40:07+00:00"
         },
         {
-            "id": 71,
+            "id": 82,
             "source": "remoteok",
             "title": "Senior Sales Engineer - Ohio",
             "company": "Saviynt",
@@ -6387,7 +6511,7 @@
             "posted_at": "2026-12-16T00:40:30+00:00"
         },
         {
-            "id": 72,
+            "id": 83,
             "source": "remoteok",
             "title": "Customer Marketing Lead",
             "company": "Lyra Health",
@@ -6398,7 +6522,7 @@
             "posted_at": "2026-12-16T00:40:08+00:00"
         },
         {
-            "id": 73,
+            "id": 84,
             "source": "remoteok",
             "title": "Scheduling Coordinator",
             "company": "Magnals",
@@ -6409,7 +6533,7 @@
             "posted_at": "2026-12-16T00:20:06+00:00"
         },
         {
-            "id": 74,
+            "id": 85,
             "source": "remoteok",
             "title": "Referral Operations Representative (Bilingual - Spanish)",
             "company": "Foodsmart",
@@ -6554,7 +6678,7 @@
             "posted_at": "2026-12-15T16:00:29+00:00"
         },
         {
-            "id": 75,
+            "id": 86,
             "source": "remoteok",
             "title": "Staff Engineer AI Native Commerce",
             "company": "Reign",
@@ -6565,7 +6689,7 @@
             "posted_at": "2026-12-15T16:00:22+00:00"
         },
         {
-            "id": 76,
+            "id": 87,
             "source": "remoteok",
             "title": "Panel Content Manager",
             "company": "M3USA",
@@ -6601,7 +6725,7 @@
             "posted_at": "2026-12-15T14:44:07+00:00"
         },
         {
-            "id": 77,
+            "id": 88,
             "source": "remoteok",
             "title": "Lead Customer Value Consultant - Germany",
             "company": "Tricentis",
@@ -6612,7 +6736,7 @@
             "posted_at": "2026-12-15T14:40:10+00:00"
         },
         {
-            "id": 78,
+            "id": 89,
             "source": "remoteok",
             "title": "Talent Development Internship (Master's or PHD)",
             "company": "J.S. Held LLC",
@@ -6685,7 +6809,7 @@
             "posted_at": "2026-12-15T13:38:12+00:00"
         },
         {
-            "id": 79,
+            "id": 90,
             "source": "remoteok",
             "title": "Sales & Solutions Specialist",
             "company": "Adobe",
@@ -6718,7 +6842,7 @@
             "posted_at": "2026-12-15T13:15:16+00:00"
         },
         {
-            "id": 80,
+            "id": 91,
             "source": "remoteok",
             "title": "System Technologist",
             "company": "Motorola Solutions",
@@ -6729,7 +6853,7 @@
             "posted_at": "2026-12-15T13:00:08+00:00"
         },
         {
-            "id": 81,
+            "id": 92,
             "source": "remoteok",
             "title": "Financial Translator (English-Spanish)",
             "company": "TransPerfect",
@@ -6740,7 +6864,7 @@
             "posted_at": "2026-12-15T12:40:22+00:00"
         },
         {
-            "id": 82,
+            "id": 93,
             "source": "remoteok",
             "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
             "company": "BrowserStack",
@@ -6835,7 +6959,7 @@
             "posted_at": "2026-12-15T10:18:36+00:00"
         },
         {
-            "id": 83,
+            "id": 94,
             "source": "remoteok",
             "title": "Talent Acquisition Consultant",
             "company": "BrowserStack",
@@ -6846,7 +6970,7 @@
             "posted_at": "2026-12-15T09:40:22+00:00"
         },
         {
-            "id": 84,
+            "id": 95,
             "source": "remoteok",
             "title": "Senior Applied Research Scientist \u00e2\u0080\u0093 Computational Geometry and Meshing",
             "company": "NVIDIA",
@@ -6868,7 +6992,7 @@
             "posted_at": "2026-12-15T08:55:39+00:00"
         },
         {
-            "id": 85,
+            "id": 96,
             "source": "remoteok",
             "title": "Senior Reliability Engineer, DGX Cloud",
             "company": "NVIDIA",
@@ -6879,7 +7003,7 @@
             "posted_at": "2026-12-15T08:40:21+00:00"
         },
         {
-            "id": 86,
+            "id": 97,
             "source": "remoteok",
             "title": "Senior Forward Deployed Engineer, Post-Training",
             "company": "NVIDIA",
@@ -6890,7 +7014,7 @@
             "posted_at": "2026-12-15T08:20:21+00:00"
         },
         {
-            "id": 87,
+            "id": 98,
             "source": "remoteok",
             "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
             "company": "BrowserStack",
@@ -6959,7 +7083,7 @@
             "posted_at": "2026-12-15T07:28:09+00:00"
         },
         {
-            "id": 88,
+            "id": 99,
             "source": "remoteok",
             "title": "Enterprise Account Executive - Major Accounts, Minnesota",
             "company": "Darktrace",
@@ -6968,39 +7092,6 @@
             "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
             "tags": [],
             "posted_at": "2026-12-15T07:20:21+00:00"
-        },
-        {
-            "id": 89,
-            "source": "remoteok",
-            "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Artist / Graphic Designer",
-            "company": "GAMURS Group",
-            "location": "Oceania",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
-            "tags": [],
-            "posted_at": "2026-12-15T05:40:20+00:00"
-        },
-        {
-            "id": 90,
-            "source": "remoteok",
-            "title": "Hefty (WoW Forever) \u00e2\u0080\u0093 Content Creator",
-            "company": "GAMURS Group",
-            "location": "Oceania",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
-            "tags": [],
-            "posted_at": "2026-12-15T05:20:23+00:00"
-        },
-        {
-            "id": 91,
-            "source": "remoteok",
-            "title": "Account Manager",
-            "company": "Valsoft Corporation",
-            "location": "UK Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-account-manager-valsoft-corporation-1138980",
-            "tags": [],
-            "posted_at": "2026-12-15T05:00:21+00:00"
         },
         {
             "id": 587,
@@ -7019,39 +7110,6 @@
             "posted_at": "2026-12-15T04:40:35+00:00"
         },
         {
-            "id": 92,
-            "source": "remoteok",
-            "title": "Implementation Consultant",
-            "company": "Valsoft Corporation",
-            "location": "UK Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
-            "tags": [],
-            "posted_at": "2026-12-15T04:40:20+00:00"
-        },
-        {
-            "id": 93,
-            "source": "remoteok",
-            "title": "SaaS Account Executive, North America",
-            "company": "Machinio",
-            "location": "US Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
-            "tags": [],
-            "posted_at": "2026-12-15T04:00:22+00:00"
-        },
-        {
-            "id": 94,
-            "source": "remoteok",
-            "title": "Staff Product Designer, AI Agents",
-            "company": "Oscilar",
-            "location": "Latin America",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
-            "tags": [],
-            "posted_at": "2026-12-15T03:40:20+00:00"
-        },
-        {
             "id": 774,
             "source": "greenhouse",
             "title": "Commercial Counsel",
@@ -7063,17 +7121,6 @@
             "posted_at": "2026-12-15T03:27:32+00:00"
         },
         {
-            "id": 95,
-            "source": "remoteok",
-            "title": "Public Sector Partnerships - US",
-            "company": "ElevenLabs",
-            "location": "US Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-            "tags": [],
-            "posted_at": "2026-12-15T03:20:20+00:00"
-        },
-        {
             "id": 2030,
             "source": "greenhouse",
             "title": "Market Manager, Indonesia",
@@ -7083,50 +7130,6 @@
             "url": "https://careers.airbnb.com/positions/8382057?gh_jid=8382057",
             "tags": [],
             "posted_at": "2026-12-15T02:40:38+00:00"
-        },
-        {
-            "id": 96,
-            "source": "remoteok",
-            "title": "Safety Engineer (Backend Leaning)",
-            "company": "ElevenLabs",
-            "location": "UK Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-            "tags": [],
-            "posted_at": "2026-12-15T02:40:21+00:00"
-        },
-        {
-            "id": 97,
-            "source": "remoteok",
-            "title": "Content Marketing Manager",
-            "company": "Salesloft",
-            "location": "US Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-            "tags": [],
-            "posted_at": "2026-12-15T01:00:23+00:00"
-        },
-        {
-            "id": 98,
-            "source": "remoteok",
-            "title": "Splunk SOAR Engineer II",
-            "company": "UV Cyber",
-            "location": "US Only",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-            "tags": [],
-            "posted_at": "2026-12-15T00:20:23+00:00"
-        },
-        {
-            "id": 99,
-            "source": "remoteok",
-            "title": "Accounting Specialist Philippines",
-            "company": "Cloudbeds",
-            "location": "Philippines",
-            "is_remote": true,
-            "url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
-            "tags": [],
-            "posted_at": "2026-12-15T00:00:30+00:00"
         },
         {
             "id": 2075,
@@ -8430,7 +8433,7 @@
             "posted_at": "2026-12-10T19:37:21+00:00"
         },
         {
-            "id": 2691,
+            "id": 2690,
             "source": "ashby",
             "title": "Staff Accountant",
             "company": "Notion",
@@ -9016,7 +9019,7 @@
             "posted_at": "2026-12-09T22:04:31+00:00"
         },
         {
-            "id": 2692,
+            "id": 2691,
             "source": "ashby",
             "title": "Research Engineer, Notion Labs",
             "company": "Notion",
@@ -9132,7 +9135,7 @@
             "posted_at": "2026-12-09T17:23:16+00:00"
         },
         {
-            "id": 2674,
+            "id": 2673,
             "source": "ashby",
             "title": "Data Scientist, Growth Marketing ",
             "company": "Notion",
@@ -9834,7 +9837,7 @@
             "posted_at": "2026-12-08T17:50:14+00:00"
         },
         {
-            "id": 2675,
+            "id": 2674,
             "source": "ashby",
             "title": "Central Sales Strategy & Operations Lead",
             "company": "Notion",
@@ -10344,7 +10347,7 @@
             "posted_at": "2026-12-07T16:30:36+00:00"
         },
         {
-            "id": 2616,
+            "id": 2615,
             "source": "ashby",
             "title": "Software Engineer, Infrastructure Security",
             "company": "Notion",
@@ -10478,7 +10481,7 @@
             "posted_at": "2026-12-07T06:03:41+00:00"
         },
         {
-            "id": 2615,
+            "id": 2614,
             "source": "ashby",
             "title": "Enterprise Technical Support Specialist",
             "company": "Notion",
@@ -10689,7 +10692,7 @@
             "posted_at": "2026-12-04T20:34:22+00:00"
         },
         {
-            "id": 2689,
+            "id": 2688,
             "source": "ashby",
             "title": "Security Engineer, Detection and Response",
             "company": "Notion",
@@ -10914,7 +10917,7 @@
             "posted_at": "2026-12-03T22:36:39+00:00"
         },
         {
-            "id": 2687,
+            "id": 2686,
             "source": "ashby",
             "title": "Software Engineer, Trust & Safety",
             "company": "Notion",
@@ -10925,7 +10928,7 @@
             "posted_at": "2026-12-03T21:10:21+00:00"
         },
         {
-            "id": 2688,
+            "id": 2687,
             "source": "ashby",
             "title": "Global Equity Admin",
             "company": "Notion",
@@ -11362,7 +11365,7 @@
             "posted_at": "2026-12-02T04:29:27+00:00"
         },
         {
-            "id": 2623,
+            "id": 2622,
             "source": "ashby",
             "title": "Business Development Manager, Japan",
             "company": "Notion",
@@ -11395,7 +11398,7 @@
             "posted_at": "2026-12-01T23:44:56+00:00"
         },
         {
-            "id": 2604,
+            "id": 2603,
             "source": "ashby",
             "title": "Business Operations & Strategy",
             "company": "Notion",
@@ -11474,7 +11477,7 @@
             "posted_at": "2026-12-01T19:47:17+00:00"
         },
         {
-            "id": 2682,
+            "id": 2681,
             "source": "ashby",
             "title": "Manager, Mid-Market Solutions Consultants",
             "company": "Notion",
@@ -11496,7 +11499,7 @@
             "posted_at": "2026-12-01T18:19:19+00:00"
         },
         {
-            "id": 2686,
+            "id": 2685,
             "source": "ashby",
             "title": "Head of Field Strategy & Operations",
             "company": "Notion",
@@ -11837,7 +11840,7 @@
             "posted_at": "2026-11-30T21:11:43+00:00"
         },
         {
-            "id": 2683,
+            "id": 2682,
             "source": "ashby",
             "title": "Manager, Mid-Market Solutions Consultants",
             "company": "Notion",
@@ -11848,7 +11851,7 @@
             "posted_at": "2026-11-30T20:05:18+00:00"
         },
         {
-            "id": 2684,
+            "id": 2683,
             "source": "ashby",
             "title": "Field Experience & Workflows Enablement Manager",
             "company": "Notion",
@@ -11859,7 +11862,7 @@
             "posted_at": "2026-11-30T19:58:01+00:00"
         },
         {
-            "id": 2685,
+            "id": 2684,
             "source": "ashby",
             "title": "Manager, Commercial Solutions Consultants",
             "company": "Notion",
@@ -11914,7 +11917,7 @@
             "posted_at": "2026-11-30T15:57:46+00:00"
         },
         {
-            "id": 2679,
+            "id": 2678,
             "source": "ashby",
             "title": "Manager, Commercial Solutions Consultant",
             "company": "Notion",
@@ -12228,7 +12231,7 @@
             "posted_at": "2026-11-25T22:06:16+00:00"
         },
         {
-            "id": 2680,
+            "id": 2679,
             "source": "ashby",
             "title": "Staff Software Engineer, AI Agents",
             "company": "Notion",
@@ -12439,7 +12442,7 @@
             "posted_at": "2026-11-25T07:08:29+00:00"
         },
         {
-            "id": 2681,
+            "id": 2680,
             "source": "ashby",
             "title": "Outcomes Architect",
             "company": "Notion",
@@ -12749,7 +12752,7 @@
             "posted_at": "2026-11-24T06:28:12+00:00"
         },
         {
-            "id": 2639,
+            "id": 2638,
             "source": "ashby",
             "title": "Design Engineer, Notion.com",
             "company": "Notion",
@@ -12819,7 +12822,7 @@
             "posted_at": "2026-11-23T18:02:43+00:00"
         },
         {
-            "id": 2672,
+            "id": 2671,
             "source": "ashby",
             "title": "Solutions Consultant, Mid-Market, Spain",
             "company": "Notion",
@@ -13033,7 +13036,7 @@
             "posted_at": "2026-11-22T15:17:01+00:00"
         },
         {
-            "id": 2678,
+            "id": 2677,
             "source": "ashby",
             "title": "Senior Principal Risk Analyst",
             "company": "Notion",
@@ -13167,7 +13170,7 @@
             "posted_at": "2026-11-20T12:32:18+00:00"
         },
         {
-            "id": 2676,
+            "id": 2675,
             "source": "ashby",
             "title": "Solutions Consultant, Enterprise, France",
             "company": "Notion",
@@ -13268,50 +13271,6 @@
             "url": "https://stripe.com/jobs/search?gh_jid=8394657",
             "tags": [],
             "posted_at": "2026-11-20T10:33:02+00:00"
-        },
-        {
-            "id": 2645,
-            "source": "ashby",
-            "title": "Manager, Forward Deployed Architect, Japan & Korea",
-            "company": "Notion",
-            "location": "Tokyo, Japan ",
-            "is_remote": true,
-            "url": "https://jobs.ashbyhq.com/notion/499868d5-70d0-4a7f-9b26-9ae64a536034",
-            "tags": [],
-            "posted_at": "2026-11-20T04:29:49+00:00"
-        },
-        {
-            "id": 1860,
-            "source": "greenhouse",
-            "title": "Manager, Deal Desk (London, United Kingdom)",
-            "company": "Figma",
-            "location": "London, England",
-            "is_remote": false,
-            "url": "https://boards.greenhouse.io/figma/jobs/6264943004?gh_jid=6264943004",
-            "tags": [],
-            "posted_at": "2026-11-20T04:09:28+00:00"
-        },
-        {
-            "id": 2453,
-            "source": "ashby",
-            "title": "Account Executive, Stack",
-            "company": "Ramp",
-            "location": "New York, NY (HQ)",
-            "is_remote": true,
-            "url": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
-            "tags": [],
-            "posted_at": "2026-11-20T01:04:32+00:00"
-        },
-        {
-            "id": 1330,
-            "source": "greenhouse",
-            "title": "Team Lead (Risk Operations) ",
-            "company": "Stripe",
-            "location": "Bengaluru, India",
-            "is_remote": false,
-            "url": "https://stripe.com/jobs/search?gh_jid=8236540",
-            "tags": [],
-            "posted_at": "2026-11-19T23:49:48+00:00"
         }
     ]
 }
